@@ -1,0 +1,138 @@
+{
+  "_actions": {
+    "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/records/25096/roles/groups",
+    "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/records/25096/roles/users",
+    "delete": "https://kadi4mat.postlithiumstorage.org/api/records/25096",
+    "edit": "https://kadi4mat.postlithiumstorage.org/api/records/25096",
+    "link_collection": "https://kadi4mat.postlithiumstorage.org/api/records/25096/collections",
+    "link_record": "https://kadi4mat.postlithiumstorage.org/api/records/25096/records",
+    "new_upload": "https://kadi4mat.postlithiumstorage.org/api/records/25096/uploads"
+  },
+  "_links": {
+    "collections": "https://kadi4mat.postlithiumstorage.org/api/records/25096/collections",
+    "download_files": "https://kadi4mat.postlithiumstorage.org/api/records/25096/files/download",
+    "file_revisions": "https://kadi4mat.postlithiumstorage.org/api/records/25096/files/revisions",
+    "files": "https://kadi4mat.postlithiumstorage.org/api/records/25096/files",
+    "group_roles": "https://kadi4mat.postlithiumstorage.org/api/records/25096/roles/groups",
+    "records_from": "https://kadi4mat.postlithiumstorage.org/api/records/25096/records?direction=in",
+    "records_to": "https://kadi4mat.postlithiumstorage.org/api/records/25096/records?direction=out",
+    "revisions": "https://kadi4mat.postlithiumstorage.org/api/records/25096/revisions",
+    "self": "https://kadi4mat.postlithiumstorage.org/api/records/25096",
+    "uploads": "https://kadi4mat.postlithiumstorage.org/api/records/25096/uploads",
+    "user_roles": "https://kadi4mat.postlithiumstorage.org/api/records/25096/roles/users",
+    "view": "https://kadi4mat.postlithiumstorage.org/records/25096"
+  },
+  "created_at": "2026-02-11T13:53:50.954897+00:00",
+  "creator": {
+    "_links": {
+      "collections": "https://kadi4mat.postlithiumstorage.org/api/users/89/collections",
+      "groups": "https://kadi4mat.postlithiumstorage.org/api/users/89/groups",
+      "identities": "https://kadi4mat.postlithiumstorage.org/api/users/89/identities",
+      "records": "https://kadi4mat.postlithiumstorage.org/api/users/89/records",
+      "self": "https://kadi4mat.postlithiumstorage.org/api/users/89",
+      "templates": "https://kadi4mat.postlithiumstorage.org/api/users/89/templates",
+      "view": "https://kadi4mat.postlithiumstorage.org/users/89"
+    },
+    "created_at": "2020-11-23T15:31:42.526335+00:00",
+    "displayname": "Frieder Scheiba",
+    "id": 89,
+    "identity": {
+      "email": "frieder.scheiba@kit.edu",
+      "email_confirmed": true,
+      "type": "ldap",
+      "username": "fscheiba"
+    },
+    "orcid": null,
+    "state": "active"
+  },
+  "description": "## About this record\n\nThis record was created programmatically via the **kadi4mat-client** TypeScript library to test record creation with nested metadata.",
+  "extras": [
+    {
+      "key": "created_by",
+      "type": "str",
+      "value": "kadi4mat-client TypeScript library"
+    },
+    {
+      "key": "temperature",
+      "type": "float",
+      "unit": "°C",
+      "value": 23.5
+    },
+    {
+      "key": "project",
+      "type": "dict",
+      "value": [
+        {
+          "key": "name",
+          "type": "str",
+          "value": "API Testing Project"
+        },
+        {
+          "key": "phase",
+          "type": "str",
+          "value": "Development"
+        }
+      ]
+    },
+    {
+      "key": "sample",
+      "type": "dict",
+      "value": [
+        {
+          "key": "name",
+          "type": "str",
+          "value": "Test Sample for API Creation"
+        },
+        {
+          "key": "type",
+          "type": "str",
+          "value": "synthetic"
+        },
+        {
+          "key": "mass",
+          "type": "float",
+          "unit": "g",
+          "value": 15.3
+        },
+        {
+          "key": "active",
+          "type": "bool",
+          "value": true
+        }
+      ]
+    },
+    {
+      "key": "test_conditions",
+      "type": "list",
+      "value": [
+        {
+          "type": "str",
+          "value": "room temperature"
+        },
+        {
+          "type": "str",
+          "value": "ambient pressure"
+        },
+        {
+          "type": "str",
+          "value": "standard atmosphere"
+        }
+      ]
+    }
+  ],
+  "id": 25096,
+  "identifier": "test-record-created-via-api-2026-02-11t13-53-50",
+  "last_modified": "2026-02-11T13:53:51.186266+00:00",
+  "license": null,
+  "plain_description": "About this record This record was created programmatically via the kadi4mat-client TypeScript library to test record creation with nested metadata.",
+  "state": "active",
+  "tags": [
+    "api",
+    "automated",
+    "test",
+    "typescript"
+  ],
+  "title": "Test Record Created via TypeScript Client",
+  "type": null,
+  "visibility": "private"
+}

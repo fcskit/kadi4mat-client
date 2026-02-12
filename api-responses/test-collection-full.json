@@ -1,0 +1,53 @@
+{
+  "_actions": {
+    "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/collections/516/roles/groups",
+    "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/collections/516/roles/users",
+    "delete": "https://kadi4mat.postlithiumstorage.org/api/collections/516",
+    "edit": "https://kadi4mat.postlithiumstorage.org/api/collections/516",
+    "link_collection": "https://kadi4mat.postlithiumstorage.org/api/collections/516/collections",
+    "link_record": "https://kadi4mat.postlithiumstorage.org/api/collections/516/records"
+  },
+  "_links": {
+    "children": "https://kadi4mat.postlithiumstorage.org/api/collections/516/collections",
+    "group_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/516/roles/groups",
+    "records": "https://kadi4mat.postlithiumstorage.org/api/collections/516/records",
+    "revisions": "https://kadi4mat.postlithiumstorage.org/api/collections/516/revisions",
+    "self": "https://kadi4mat.postlithiumstorage.org/api/collections/516",
+    "user_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/516/roles/users",
+    "view": "https://kadi4mat.postlithiumstorage.org/collections/516"
+  },
+  "created_at": "2026-02-11T11:35:53.896294+00:00",
+  "creator": {
+    "_links": {
+      "collections": "https://kadi4mat.postlithiumstorage.org/api/users/89/collections",
+      "groups": "https://kadi4mat.postlithiumstorage.org/api/users/89/groups",
+      "identities": "https://kadi4mat.postlithiumstorage.org/api/users/89/identities",
+      "records": "https://kadi4mat.postlithiumstorage.org/api/users/89/records",
+      "self": "https://kadi4mat.postlithiumstorage.org/api/users/89",
+      "templates": "https://kadi4mat.postlithiumstorage.org/api/users/89/templates",
+      "view": "https://kadi4mat.postlithiumstorage.org/users/89"
+    },
+    "created_at": "2020-11-23T15:31:42.526335+00:00",
+    "displayname": "Frieder Scheiba",
+    "id": 89,
+    "identity": {
+      "email": "frieder.scheiba@kit.edu",
+      "email_confirmed": true,
+      "type": "ldap",
+      "username": "fscheiba"
+    },
+    "orcid": null,
+    "state": "active"
+  },
+  "description": "Dummy collection for testing purposes.",
+  "id": 516,
+  "identifier": "dummy-collection",
+  "last_modified": "2026-02-11T11:35:54.089454+00:00",
+  "plain_description": "Dummy collection for testing purposes.",
+  "state": "active",
+  "tags": [
+    "collection"
+  ],
+  "title": "Dummy Collection",
+  "visibility": "private"
+}

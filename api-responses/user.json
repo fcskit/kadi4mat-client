@@ -1,0 +1,22 @@
+{
+  "_links": {
+    "collections": "https://kadi4mat.postlithiumstorage.org/api/users/89/collections",
+    "groups": "https://kadi4mat.postlithiumstorage.org/api/users/89/groups",
+    "identities": "https://kadi4mat.postlithiumstorage.org/api/users/89/identities",
+    "records": "https://kadi4mat.postlithiumstorage.org/api/users/89/records",
+    "self": "https://kadi4mat.postlithiumstorage.org/api/users/89",
+    "templates": "https://kadi4mat.postlithiumstorage.org/api/users/89/templates",
+    "view": "https://kadi4mat.postlithiumstorage.org/users/89"
+  },
+  "created_at": "2020-11-23T15:31:42.526335+00:00",
+  "displayname": "Frieder Scheiba",
+  "id": 89,
+  "identity": {
+    "email": "frieder.scheiba@kit.edu",
+    "email_confirmed": true,
+    "type": "ldap",
+    "username": "fscheiba"
+  },
+  "orcid": null,
+  "state": "active"
+}

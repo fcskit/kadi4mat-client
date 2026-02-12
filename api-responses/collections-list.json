@@ -1,0 +1,550 @@
+{
+  "_actions": {
+    "new_collection": "https://kadi4mat.postlithiumstorage.org/api/collections"
+  },
+  "_pagination": {
+    "_links": {
+      "next": "https://kadi4mat.postlithiumstorage.org/api/collections?page=2&per_page=10&query=&sort=_score&visibility=&explicit_permissions=False&tag_operator=or&instance=",
+      "self": "https://kadi4mat.postlithiumstorage.org/api/collections?page=1&per_page=10&query=&sort=_score&visibility=&explicit_permissions=False&tag_operator=or&instance="
+    },
+    "page": 1,
+    "per_page": 10,
+    "total_items": 42,
+    "total_pages": 5
+  },
+  "items": [
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/collections/516/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/collections/516/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/collections/516",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/collections/516",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/collections/516/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/collections/516/records"
+      },
+      "_links": {
+        "children": "https://kadi4mat.postlithiumstorage.org/api/collections/516/collections",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/516/roles/groups",
+        "records": "https://kadi4mat.postlithiumstorage.org/api/collections/516/records",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/collections/516/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/collections/516",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/516/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/collections/516"
+      },
+      "created_at": "2026-02-11T11:35:53.896294+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/89/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/89/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/89/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/89/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/89",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/89/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/89"
+        },
+        "created_at": "2020-11-23T15:31:42.526335+00:00",
+        "displayname": "Frieder Scheiba",
+        "id": 89,
+        "identity": {
+          "email": "frieder.scheiba@kit.edu",
+          "email_confirmed": true,
+          "type": "ldap",
+          "username": "fscheiba"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "description": "Dummy collection for testing purposes.",
+      "id": 516,
+      "identifier": "dummy-collection",
+      "last_modified": "2026-02-11T11:35:54.089454+00:00",
+      "plain_description": "Dummy collection for testing purposes.",
+      "state": "active",
+      "tags": [
+        "collection"
+      ],
+      "title": "Dummy Collection",
+      "visibility": "private"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/collections/303/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/collections/303/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/collections/303",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/collections/303",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/collections/303/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/collections/303/records"
+      },
+      "_links": {
+        "children": "https://kadi4mat.postlithiumstorage.org/api/collections/303/collections",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/303/roles/groups",
+        "records": "https://kadi4mat.postlithiumstorage.org/api/collections/303/records",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/collections/303/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/collections/303",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/303/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/collections/303"
+      },
+      "created_at": "2023-06-14T11:31:00.042499+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/231/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/231/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/231/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/231/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/231",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/231/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/231"
+        },
+        "displayname": "Hafiz Noman",
+        "id": 231,
+        "identity": {
+          "type": "ldap",
+          "username": "hnoman"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "description": "The ontology is published on GitHub Pages and can be accessed via the following link. https://kit-mms.github.io/Onto4POLIS.github.io/",
+      "id": 303,
+      "identifier": "onto4polis",
+      "last_modified": "2026-02-05T11:30:27.659778+00:00",
+      "plain_description": "The ontology is published on GitHub Pages and can be accessed via the following link. https://kit-mms.github.io/Onto4POLIS.github.io/",
+      "state": "active",
+      "tags": [
+        "battery",
+        "onto4polis",
+        "ontology",
+        "simulation"
+      ],
+      "title": "Onto4Polis",
+      "visibility": "private"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/collections/478/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/collections/478/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/collections/478",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/collections/478",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/collections/478/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/collections/478/records"
+      },
+      "_links": {
+        "children": "https://kadi4mat.postlithiumstorage.org/api/collections/478/collections",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/478/roles/groups",
+        "records": "https://kadi4mat.postlithiumstorage.org/api/collections/478/records",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/collections/478/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/collections/478",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/478/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/collections/478"
+      },
+      "created_at": "2025-07-14T12:58:19.709128+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/281/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/281/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/281/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/281/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/281",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/281/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/281"
+        },
+        "displayname": "LM16 Battler",
+        "id": 281,
+        "identity": {
+          "type": "ldap",
+          "username": "lbattler"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "description": "XRD data collection of all measurements that involve device calibrations.",
+      "id": 478,
+      "identifier": "xrd_collection_ag_calibration",
+      "last_modified": "2026-01-26T16:44:23.782170+00:00",
+      "plain_description": "XRD data collection of all measurements that involve device calibrations.",
+      "state": "active",
+      "tags": [
+        "calibration",
+        "diffraction",
+        "lab6",
+        "lm16",
+        "measurements",
+        "nist",
+        "standarts",
+        "stoe",
+        "xrd"
+      ],
+      "title": "Ag-XRD_Collection of all Calibrations",
+      "visibility": "private"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/collections/510/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/collections/510/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/collections/510",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/collections/510",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/collections/510/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/collections/510/records"
+      },
+      "_links": {
+        "children": "https://kadi4mat.postlithiumstorage.org/api/collections/510/collections",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/510/roles/groups",
+        "records": "https://kadi4mat.postlithiumstorage.org/api/collections/510/records",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/collections/510/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/collections/510",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/510/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/collections/510"
+      },
+      "created_at": "2026-01-13T08:22:47.975557+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/43/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/43/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/43/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/43/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/43",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/43/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/43"
+        },
+        "displayname": "Till Ortmann",
+        "id": 43,
+        "identity": {
+          "type": "ldap",
+          "username": "tortmann"
+        },
+        "orcid": "0000-0001-8482-1794",
+        "state": "active"
+      },
+      "description": "The data set consists of series of measurements from electrochemical impedance spectroscopy (EIS) to characterize the inorganic ceramic solid electrolyte with the composition Na~3.4~Zr~2~Si~2.4~P~0.6~O~12~. The data set presented serves as the basis for the following publication:\n\n**Title:** Kinetics and Pore Formation of the Sodium Metal Anode on NASICON-Type Na~3.4~Zr~2~Si~2.4~P~0.6~O~12~ for Sodium Solid-State Batteries\n\n**Authors:** Till Ortmann, Simon Burkhardt, Janis Kevin Eckhardt, Till Fuchs, Ziming Ding, Joachim Sann, Marcus Rohnke, Qianli Ma, Frank Tietz, Dina Fattakhova-Rohlfing, Christian Kübel, Olivier Guillon, Christian Heiliger, and Jürgen Janek\n\n**DOI:** 10.1002/aenm.202202712\n\n**Abstract:** In recent years, many efforts have been made to introduce reversible alkalimetal anodes using solid electrolytes in order to increase the energy densityof next-generation batteries. In this respect, Na~3.4~Zr~2~Si~2.4~P~0.6~O~12~ is a promisingsolid electrolyte for solid-state sodium batteries, due to its high ionic conduc-tivity and apparent stability versus sodium metal. The formation of a kineticallystable interphase in contact with sodium metal is revealed by time-resolvedimpedance analysis, in situ X-ray photoelectron spectroscopy, and transmis-sion electron microscopy. Based on pressure- and temperature-dependentimpedance analyses, it is concluded that the Na|Na~3.4~Zr~2~Si~2.4~P~0.6~O~12~ interfacekinetics is dominated by current constriction rather than by charge transfer.Cross-sections of the interface after anodic dissolution at various mechanicalloads visualize the formed pore structure due to the accumulation of vacanciesnear the interface. The temporal evolution of the pore morphology after anodicdissolution is monitored by time-resolved impedance analysis. Equilibration ofthe interface is observed even under extremely low external mechanical load,which is attributed to fast vacancy diffusion in sodium metal, while equilibra-tion is faster and mainly caused by creep at increased external load. The pre-sented information provides useful insights into a more profound evaluationof the sodium metal anode in solid-state batteries.",
+      "id": 510,
+      "identifier": "publication_advanced-energy-materials_2023-13-2202",
+      "last_modified": "2026-01-13T08:45:57.261846+00:00",
+      "plain_description": "The data set consists of series of measurements from electrochemical impedance spectroscopy (EIS) to characterize the inorganic ceramic solid electrolyte with the composition Na~3.4~Zr~2~Si~2.4~P~0.6~O~12~. The data set presented serves as the basis for the following publication: Title: Kinetics and Pore Formation of the Sodium Metal Anode on NASICON-Type Na~3.4~Zr~2~Si~2.4~P~0.6~O~12~ for Sodium Solid-State Batteries Authors: Till Ortmann, Simon Burkhardt, Janis Kevin Eckhardt, Till Fuchs, Ziming Ding, Joachim Sann, Marcus Rohnke, Qianli Ma, Frank Tietz, Dina Fattakhova-Rohlfing, Christian Kübel, Olivier Guillon, Christian Heiliger, and Jürgen Janek DOI: 10.1002/aenm.202202712 Abstract: In recent years, many efforts have been made to introduce reversible alkalimetal anodes using solid electrolytes in order to increase the energy densityof next-generation batteries. In this respect, Na~3.4~Zr~2~Si~2.4~P~0.6~O~12~ is a promisingsolid electrolyte for solid-state sodium batteries, due to its high ionic conduc-tivity and apparent stability versus sodium metal. The formation of a kineticallystable interphase in contact with sodium metal is revealed by time-resolvedimpedance analysis, in situ X-ray photoelectron spectroscopy, and transmis-sion electron microscopy. Based on pressure- and temperature-dependentimpedance analyses, it is concluded that the Na|Na~3.4~Zr~2~Si~2.4~P~0.6~O~12~ interfacekinetics is dominated by current constriction rather than by charge transfer.Cross-sections of the interface after anodic dissolution at various mechanicalloads visualize the formed pore structure due to the accumulation of vacanciesnear the interface. The temporal evolution of the pore morphology after anodicdissolution is monitored by time-resolved impedance analysis. Equilibration ofthe interface is observed even under extremely low external mechanical load,which is attributed to fast vacancy diffusion in sodium metal, while equilibra-tion is faster and mainly caused by creep at increased external load. The pre-sented information provides useful insights into a more profound evaluationof the sodium metal anode in solid-state batteries.",
+      "state": "active",
+      "tags": [
+        "interphase growth",
+        "nasicon",
+        "nzsp",
+        "sei formation",
+        "sodium metal",
+        "solid-state battery"
+      ],
+      "title": "Publication_Advanced Energy Materials_2023-13-2202712",
+      "visibility": "public"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/collections/476/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/collections/476/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/collections/476",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/collections/476",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/collections/476/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/collections/476/records"
+      },
+      "_links": {
+        "children": "https://kadi4mat.postlithiumstorage.org/api/collections/476/collections",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/476/roles/groups",
+        "records": "https://kadi4mat.postlithiumstorage.org/api/collections/476/records",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/collections/476/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/collections/476",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/476/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/collections/476"
+      },
+      "created_at": "2025-07-11T16:59:03.599487+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/281/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/281/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/281/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/281/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/281",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/281/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/281"
+        },
+        "displayname": "LM16 Battler",
+        "id": 281,
+        "identity": {
+          "type": "ldap",
+          "username": "lbattler"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "description": "XRD data collection of all measurements that involve device calibrations.",
+      "id": 476,
+      "identifier": "xrd_collection_mo_calibration",
+      "last_modified": "2026-01-07T14:42:36.446158+00:00",
+      "plain_description": "XRD data collection of all measurements that involve device calibrations.",
+      "state": "active",
+      "tags": [
+        "calibration",
+        "diffraction",
+        "lab6",
+        "lm16",
+        "measurements",
+        "nist",
+        "standarts",
+        "stoe",
+        "xrd"
+      ],
+      "title": "Mo-XRD_Collection of all Calibrations",
+      "visibility": "private"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/collections/452/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/collections/452/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/collections/452",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/collections/452",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/collections/452/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/collections/452/records"
+      },
+      "_links": {
+        "children": "https://kadi4mat.postlithiumstorage.org/api/collections/452/collections",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/452/roles/groups",
+        "records": "https://kadi4mat.postlithiumstorage.org/api/collections/452/records",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/collections/452/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/collections/452",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/452/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/collections/452"
+      },
+      "created_at": "2025-02-21T11:17:58.945405+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/259/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/259/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/259/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/259/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/259",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/259/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/259"
+        },
+        "displayname": "Isabel Morhenn",
+        "id": 259,
+        "identity": {
+          "type": "ldap",
+          "username": "imorhenn"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "description": "All batteries build with PVBV and X-PVBV polymers with chloride or hexafluorophosphate anions.",
+      "id": 452,
+      "identifier": "pvbv",
+      "last_modified": "2026-01-06T14:46:30.393643+00:00",
+      "plain_description": "All batteries build with PVBV and X-PVBV polymers with chloride or hexafluorophosphate anions.",
+      "state": "active",
+      "tags": [
+        "pvbv",
+        "viologen",
+        "x-pvbv"
+      ],
+      "title": "(X-)PVBV",
+      "visibility": "public"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/collections/400/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/collections/400/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/collections/400",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/collections/400",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/collections/400/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/collections/400/records"
+      },
+      "_links": {
+        "children": "https://kadi4mat.postlithiumstorage.org/api/collections/400/collections",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/400/roles/groups",
+        "records": "https://kadi4mat.postlithiumstorage.org/api/collections/400/records",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/collections/400/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/collections/400",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/400/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/collections/400"
+      },
+      "created_at": "2024-08-09T08:26:09.531740+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/259/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/259/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/259/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/259/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/259",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/259/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/259"
+        },
+        "displayname": "Isabel Morhenn",
+        "id": 259,
+        "identity": {
+          "type": "ldap",
+          "username": "imorhenn"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "description": "All batteries made with X-PVMPT as electrode material",
+      "id": 400,
+      "identifier": "x-pvmpt",
+      "last_modified": "2026-01-06T12:57:08.082808+00:00",
+      "plain_description": "All batteries made with X-PVMPT as electrode material",
+      "state": "active",
+      "tags": [
+        "im",
+        "pvmpt",
+        "x-pvmpt"
+      ],
+      "title": "X-PVMPT",
+      "visibility": "public"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/collections/450/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/collections/450/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/collections/450",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/collections/450",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/collections/450/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/collections/450/records"
+      },
+      "_links": {
+        "children": "https://kadi4mat.postlithiumstorage.org/api/collections/450/collections",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/450/roles/groups",
+        "records": "https://kadi4mat.postlithiumstorage.org/api/collections/450/records",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/collections/450/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/collections/450",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/450/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/collections/450"
+      },
+      "created_at": "2025-02-13T14:31:31.373496+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/259/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/259/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/259/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/259/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/259",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/259/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/259"
+        },
+        "displayname": "Isabel Morhenn",
+        "id": 259,
+        "identity": {
+          "type": "ldap",
+          "username": "imorhenn"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "description": "All batteries with p-DPPZ as electrode material.",
+      "id": 450,
+      "identifier": "p-dppz",
+      "last_modified": "2025-12-28T14:06:24.409947+00:00",
+      "plain_description": "All batteries with p-DPPZ as electrode material.",
+      "state": "active",
+      "tags": [
+        "pdppz"
+      ],
+      "title": "p-DPPZ",
+      "visibility": "public"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/collections/319/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/collections/319/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/collections/319",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/collections/319",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/collections/319/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/collections/319/records"
+      },
+      "_links": {
+        "children": "https://kadi4mat.postlithiumstorage.org/api/collections/319/collections",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/319/roles/groups",
+        "record_template": "https://kadi4mat.postlithiumstorage.org/api/templates/201",
+        "records": "https://kadi4mat.postlithiumstorage.org/api/collections/319/records",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/collections/319/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/collections/319",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/319/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/collections/319"
+      },
+      "created_at": "2023-07-18T09:03:19.571705+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/185/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/185/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/185/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/185/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/185",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/185/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/185"
+        },
+        "displayname": "David Schäfer",
+        "id": 185,
+        "identity": {
+          "type": "ldap",
+          "username": "dschaefer"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "description": "",
+      "id": 319,
+      "identifier": "multiscale-investigation-of-sodium-ion-battery",
+      "last_modified": "2025-10-30T16:00:00.280138+00:00",
+      "plain_description": "",
+      "state": "active",
+      "tags": [],
+      "title": "Multiscale Investigation of Sodium Ion Battery Anodes: Analytical Techniques and Applications",
+      "visibility": "public"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/collections/498/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/collections/498/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/collections/498",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/collections/498",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/collections/498/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/collections/498/records"
+      },
+      "_links": {
+        "children": "https://kadi4mat.postlithiumstorage.org/api/collections/498/collections",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/498/roles/groups",
+        "records": "https://kadi4mat.postlithiumstorage.org/api/collections/498/records",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/collections/498/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/collections/498",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/collections/498/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/collections/498"
+      },
+      "created_at": "2025-09-22T11:47:29.444977+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/145/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/145/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/145/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/145/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/145",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/145/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/145"
+        },
+        "displayname": "Sibylle Riedel",
+        "id": 145,
+        "identity": {
+          "type": "ldap",
+          "username": "sriedel"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "description": "This is a collection featuring the data generated and used within the paper: “A MECHANICAL ENGINEERING APPROACH TOWARDS PRACTICAL CALCIUM METAL ANODES WITH IMPROVED ELECTROCHEMICAL PERFORMANCE”",
+      "id": 498,
+      "identifier": "20250922_ca_battery_metal_anode",
+      "last_modified": "2025-09-22T12:33:50.604700+00:00",
+      "plain_description": "This is a collection featuring the data generated and used within the paper: “A MECHANICAL ENGINEERING APPROACH TOWARDS PRACTICAL CALCIUM METAL ANODES WITH IMPROVED ELECTROCHEMICAL PERFORMANCE”",
+      "state": "active",
+      "tags": [
+        "calcium battery",
+        "foil",
+        "mechanical property",
+        "metal anode"
+      ],
+      "title": "A MECHANICAL ENGINEERING APPROACH TOWARDS PRACTICAL CALCIUM METAL ANODES WITH IMPROVED ELECTROCHEMICAL PERFORMANCE",
+      "visibility": "private"
+    }
+  ]
+}

@@ -1,0 +1,1337 @@
+{
+  "_actions": {
+    "new_template": "https://kadi4mat.postlithiumstorage.org/api/templates"
+  },
+  "_pagination": {
+    "_links": {
+      "next": "https://kadi4mat.postlithiumstorage.org/api/templates?page=2&per_page=10&query=&sort=_score&visibility=&explicit_permissions=False&type=&instance=",
+      "self": "https://kadi4mat.postlithiumstorage.org/api/templates?page=1&per_page=10&query=&sort=_score&visibility=&explicit_permissions=False&type=&instance="
+    },
+    "page": 1,
+    "per_page": 10,
+    "total_items": 22,
+    "total_pages": 3
+  },
+  "items": [
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/templates/257/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/templates/257/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/templates/257",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/templates/257"
+      },
+      "_links": {
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/257/roles/groups",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/templates/257/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/templates/257",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/257/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/templates/257"
+      },
+      "created_at": "2025-12-09T13:25:03.214810+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/185/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/185/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/185/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/185/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/185",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/185/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/185"
+        },
+        "displayname": "David Schäfer",
+        "id": 185,
+        "identity": {
+          "type": "ldap",
+          "username": "dschaefer"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "data": {
+        "collections": [],
+        "description": "",
+        "extras": [],
+        "identifier": "",
+        "license": null,
+        "record_links": [],
+        "roles": [],
+        "tags": [],
+        "title": "",
+        "type": null
+      },
+      "description": "",
+      "id": 257,
+      "identifier": "data-import_ds",
+      "last_modified": "2025-12-09T13:25:30.454737+00:00",
+      "plain_description": "",
+      "state": "active",
+      "title": "data import_DS",
+      "type": "record",
+      "visibility": "public"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/templates/256/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/templates/256/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/templates/256",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/templates/256"
+      },
+      "_links": {
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/256/roles/groups",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/templates/256/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/templates/256",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/256/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/templates/256"
+      },
+      "created_at": "2025-08-20T09:09:08.206226+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/259/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/259/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/259/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/259/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/259",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/259/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/259"
+        },
+        "displayname": "Isabel Morhenn",
+        "id": 259,
+        "identity": {
+          "type": "ldap",
+          "username": "imorhenn"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "data": {
+        "collections": [],
+        "description": "",
+        "extras": [
+          {
+            "key": "elctrode number/name",
+            "type": "str",
+            "validation": {
+              "required": true
+            },
+            "value": null
+          },
+          {
+            "key": "start potential",
+            "type": "dict",
+            "value": [
+              {
+                "key": "value",
+                "type": "float",
+                "unit": "V",
+                "validation": {
+                  "required": true
+                },
+                "value": null
+              },
+              {
+                "key": "vs. (Eoc or Ref)",
+                "type": "str",
+                "validation": {
+                  "required": true
+                },
+                "value": null
+              }
+            ]
+          },
+          {
+            "key": "start upper potential limit (vs. Ref)",
+            "type": "float",
+            "unit": "V",
+            "validation": {
+              "required": true
+            },
+            "value": null
+          },
+          {
+            "key": "start lower potential limit (vs. Ref)",
+            "type": "float",
+            "unit": "V",
+            "validation": {
+              "required": true
+            },
+            "value": null
+          },
+          {
+            "key": "new potential limit (in correct order, separated with \";\")",
+            "type": "str",
+            "validation": {
+              "required": true
+            },
+            "value": null
+          },
+          {
+            "key": "scan rate (negative, when reducing first)",
+            "type": "float",
+            "unit": "mV/s",
+            "validation": {
+              "required": true
+            },
+            "value": null
+          },
+          {
+            "key": "stop potential (vs. Ref)",
+            "type": "float",
+            "unit": "V",
+            "validation": {
+              "required": true
+            },
+            "value": null
+          },
+          {
+            "key": "number of scans for each potential limit",
+            "type": "str",
+            "validation": {
+              "required": true
+            },
+            "value": null
+          }
+        ],
+        "identifier": "",
+        "license": null,
+        "record_links": [],
+        "roles": [
+          {
+            "role": "editor",
+            "subject_id": 58,
+            "subject_type": "group"
+          }
+        ],
+        "tags": [
+          "cv"
+        ],
+        "title": "",
+        "type": "cv"
+      },
+      "description": "CV measurement with different potential ranges. Choose negative scan rate when reduction takes place first.",
+      "id": 256,
+      "identifier": "cv-potential-range-test-ak-esser",
+      "last_modified": "2025-08-20T09:15:42.258015+00:00",
+      "plain_description": "CV measurement with different potential ranges. Choose negative scan rate when reduction takes place first.",
+      "state": "active",
+      "title": "CV potential range test AK Esser",
+      "type": "record",
+      "visibility": "public"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/templates/255/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/templates/255/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/templates/255",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/templates/255"
+      },
+      "_links": {
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/255/roles/groups",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/templates/255/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/templates/255",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/255/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/templates/255"
+      },
+      "created_at": "2025-08-20T08:46:07.220218+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/259/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/259/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/259/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/259/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/259",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/259/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/259"
+        },
+        "displayname": "Isabel Morhenn",
+        "id": 259,
+        "identity": {
+          "type": "ldap",
+          "username": "imorhenn"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "data": {
+        "collections": [],
+        "description": "",
+        "extras": [
+          {
+            "key": "Electrode",
+            "type": "str",
+            "value": null
+          },
+          {
+            "key": "charging rate",
+            "type": "float",
+            "unit": "C",
+            "value": null
+          },
+          {
+            "key": "current I (negative if discharged first)",
+            "type": "float",
+            "unit": "µA",
+            "value": null
+          },
+          {
+            "key": "start upper potential limit",
+            "type": "float",
+            "unit": "V",
+            "value": null
+          },
+          {
+            "key": "start lower potential limit",
+            "type": "float",
+            "unit": "V",
+            "value": null
+          },
+          {
+            "key": "new potential limit (in correct order, separated with \";\")",
+            "type": "str",
+            "value": null
+          },
+          {
+            "key": "number of cycles for each potential limit",
+            "type": "int",
+            "unit": null,
+            "value": null
+          }
+        ],
+        "identifier": "",
+        "license": null,
+        "record_links": [],
+        "roles": [
+          {
+            "role": "member",
+            "subject_id": 58,
+            "subject_type": "group"
+          }
+        ],
+        "tags": [
+          "gcpl"
+        ],
+        "title": "",
+        "type": "gcpl"
+      },
+      "description": "Galcanostatic cycling with potential limitation\ndifferent potential ranges\nlink with respective electrode/cell",
+      "id": 255,
+      "identifier": "gcpl-potential-range-test-ak-esser",
+      "last_modified": "2025-08-20T08:48:05.419083+00:00",
+      "plain_description": "Galcanostatic cycling with potential limitation different potential ranges link with respective electrode/cell",
+      "state": "active",
+      "title": "GCPL potential range test AK Esser",
+      "type": "record",
+      "visibility": "public"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/templates/252/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/templates/252/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/templates/252",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/templates/252"
+      },
+      "_links": {
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/252/roles/groups",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/templates/252/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/templates/252",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/252/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/templates/252"
+      },
+      "created_at": "2025-02-21T10:32:33.363073+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/259/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/259/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/259/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/259/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/259",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/259/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/259"
+        },
+        "displayname": "Isabel Morhenn",
+        "id": 259,
+        "identity": {
+          "type": "ldap",
+          "username": "imorhenn"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "data": {
+        "collections": [],
+        "description": "",
+        "extras": [
+          {
+            "key": "Electrode",
+            "type": "str",
+            "value": null
+          },
+          {
+            "key": "Apply E (min)",
+            "type": "float",
+            "unit": "V",
+            "value": null
+          },
+          {
+            "key": "Apply E (max)",
+            "type": "float",
+            "unit": "V",
+            "value": null
+          },
+          {
+            "key": "Apply vs. (Ref, Eoc...)",
+            "type": "str",
+            "value": null
+          },
+          {
+            "key": "E-steps",
+            "type": "float",
+            "unit": "V",
+            "value": null
+          },
+          {
+            "key": "for t",
+            "type": "float",
+            "unit": "min",
+            "value": null
+          },
+          {
+            "key": "number of cycles",
+            "type": "int",
+            "unit": null,
+            "value": null
+          }
+        ],
+        "identifier": "",
+        "license": null,
+        "record_links": [],
+        "roles": [
+          {
+            "role": "member",
+            "subject_id": 58,
+            "subject_type": "group"
+          }
+        ],
+        "tags": [
+          "ca"
+        ],
+        "title": "",
+        "type": "ca"
+      },
+      "description": "Chronoamperometry\nlink with respective electrode/cell",
+      "id": 252,
+      "identifier": "ca-ak-esser",
+      "last_modified": "2025-02-21T10:47:03.989139+00:00",
+      "plain_description": "Chronoamperometry link with respective electrode/cell",
+      "state": "active",
+      "title": "CA AK Esser",
+      "type": "record",
+      "visibility": "public"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/templates/253/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/templates/253/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/templates/253",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/templates/253"
+      },
+      "_links": {
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/253/roles/groups",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/templates/253/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/templates/253",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/253/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/templates/253"
+      },
+      "created_at": "2025-02-21T10:41:16.809967+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/259/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/259/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/259/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/259/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/259",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/259/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/259"
+        },
+        "displayname": "Isabel Morhenn",
+        "id": 259,
+        "identity": {
+          "type": "ldap",
+          "username": "imorhenn"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "data": {
+        "collections": [],
+        "description": "",
+        "extras": [
+          {
+            "key": "Electrode",
+            "type": "str",
+            "value": null
+          },
+          {
+            "key": "Apply I (min)",
+            "type": "float",
+            "unit": "mA",
+            "value": null
+          },
+          {
+            "key": "Apply I (max)",
+            "type": "float",
+            "unit": "mA",
+            "value": null
+          },
+          {
+            "key": "Apply vs. (Ref, Eoc...)",
+            "type": "str",
+            "value": null
+          },
+          {
+            "key": "I-steps",
+            "type": "str",
+            "value": null
+          },
+          {
+            "key": "for t",
+            "type": "float",
+            "unit": "min",
+            "value": null
+          },
+          {
+            "key": "number of cycles per applied I",
+            "type": "int",
+            "unit": null,
+            "value": null
+          }
+        ],
+        "identifier": "",
+        "license": null,
+        "record_links": [],
+        "roles": [
+          {
+            "role": "member",
+            "subject_id": 58,
+            "subject_type": "group"
+          }
+        ],
+        "tags": [
+          "cp"
+        ],
+        "title": "",
+        "type": "cp"
+      },
+      "description": "Chronopotentiometry\nlink with respective electrode/cell",
+      "id": 253,
+      "identifier": "cp-ak-esser",
+      "last_modified": "2025-02-21T10:46:47.682506+00:00",
+      "plain_description": "Chronopotentiometry link with respective electrode/cell",
+      "state": "active",
+      "title": "CP AK Esser",
+      "type": "record",
+      "visibility": "public"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/templates/234/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/templates/234/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/templates/234",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/templates/234"
+      },
+      "_links": {
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/234/roles/groups",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/templates/234/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/templates/234",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/234/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/templates/234"
+      },
+      "created_at": "2024-06-17T16:57:21.009680+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/232/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/232/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/232/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/232/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/232",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/232/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/232"
+        },
+        "displayname": "Arnd Koeppe",
+        "id": 232,
+        "identity": {
+          "type": "ldap",
+          "username": "akoeppe"
+        },
+        "orcid": "0000-0002-4833-1306",
+        "state": "active"
+      },
+      "data": {
+        "collections": [
+          391
+        ],
+        "description": "# Comments\n- Comment 1\n- Comment 2\n- Comment 3\n\n# Description of cell assembly process\n\n[Please insert description or upload as a file (maybe from experimental protocol)]",
+        "extras": [
+          {
+            "key": "Metadata",
+            "type": "dict",
+            "value": [
+              {
+                "key": "cell id",
+                "type": "str",
+                "validation": {
+                  "required": true
+                },
+                "value": null
+              },
+              {
+                "key": "type of cycler",
+                "type": "str",
+                "validation": {
+                  "required": true
+                },
+                "value": null
+              },
+              {
+                "key": "current range",
+                "type": "dict",
+                "value": [
+                  {
+                    "key": "minimum current",
+                    "type": "float",
+                    "unit": "mA",
+                    "validation": {
+                      "required": true
+                    },
+                    "value": null
+                  },
+                  {
+                    "key": "maximum current",
+                    "type": "float",
+                    "unit": "mA",
+                    "validation": {
+                      "required": true
+                    },
+                    "value": null
+                  }
+                ]
+              },
+              {
+                "key": "cell holder and contacts",
+                "type": "str",
+                "validation": {
+                  "required": true
+                },
+                "value": null
+              },
+              {
+                "key": "formation time and date (CET)",
+                "type": "date",
+                "validation": {
+                  "required": true
+                },
+                "value": null
+              },
+              {
+                "key": "cycling time and date (CET)",
+                "type": "date",
+                "validation": {
+                  "required": true
+                },
+                "value": null
+              },
+              {
+                "key": "test temperature",
+                "type": "float",
+                "unit": "°C",
+                "validation": {
+                  "required": true
+                },
+                "value": null
+              },
+              {
+                "key": "temperature control",
+                "type": "str",
+                "validation": {
+                  "options": [
+                    "Climatic chamber/cabinet",
+                    "Climatic room",
+                    "individually cooled",
+                    "none",
+                    "other (please describe in descriptions)"
+                  ],
+                  "required": true
+                },
+                "value": null
+              }
+            ]
+          },
+          {
+            "key": "cell assembly completed time and date (CET)",
+            "type": "date",
+            "value": null
+          },
+          {
+            "key": "cell",
+            "type": "dict",
+            "value": [
+              {
+                "key": "cell format",
+                "type": "str",
+                "value": null
+              },
+              {
+                "key": "manuacturer",
+                "type": "str",
+                "value": null
+              },
+              {
+                "key": "steel type",
+                "type": "str",
+                "value": null
+              }
+            ]
+          },
+          {
+            "key": "anode",
+            "type": "dict",
+            "value": [
+              {
+                "key": "mass",
+                "type": "float",
+                "unit": "mg",
+                "validation": {
+                  "required": true
+                },
+                "value": null
+              },
+              {
+                "key": "loading (mass minus foil)",
+                "type": "float",
+                "unit": "mg",
+                "validation": {
+                  "required": true
+                },
+                "value": null
+              }
+            ]
+          },
+          {
+            "key": "cathode",
+            "type": "dict",
+            "value": [
+              {
+                "key": "mass",
+                "type": "float",
+                "unit": "mg",
+                "validation": {
+                  "required": true
+                },
+                "value": null
+              },
+              {
+                "key": "loading (mass minus foil)",
+                "type": "float",
+                "unit": "mg",
+                "validation": {
+                  "required": true
+                },
+                "value": null
+              }
+            ]
+          },
+          {
+            "key": "electrolyte",
+            "type": "dict",
+            "value": [
+              {
+                "key": "mass",
+                "type": "float",
+                "unit": "mg",
+                "value": null
+              }
+            ]
+          },
+          {
+            "key": "cell stack",
+            "type": "dict",
+            "value": [
+              {
+                "key": "number of spacers",
+                "type": "int",
+                "unit": null,
+                "value": null
+              },
+              {
+                "key": "height of spacers",
+                "type": "float",
+                "unit": "µm",
+                "value": null
+              },
+              {
+                "key": "type of spring",
+                "type": "str",
+                "value": null
+              }
+            ]
+          },
+          {
+            "key": "vacccumation",
+            "type": "dict",
+            "value": [
+              {
+                "key": "type of pump",
+                "type": "str",
+                "value": null
+              },
+              {
+                "key": "nominal vaccuum",
+                "type": "str",
+                "value": null
+              },
+              {
+                "key": "drying time",
+                "type": "float",
+                "unit": "h",
+                "value": null
+              }
+            ]
+          },
+          {
+            "key": "glovebox conditions",
+            "type": "dict",
+            "value": [
+              {
+                "key": "main gas",
+                "type": "str",
+                "value": null
+              },
+              {
+                "key": "H20",
+                "type": "float",
+                "unit": "ppm",
+                "value": null
+              },
+              {
+                "key": "O2",
+                "type": "float",
+                "unit": "ppm",
+                "value": null
+              }
+            ]
+          },
+          {
+            "key": "Crimping",
+            "type": "dict",
+            "value": [
+              {
+                "key": "Type of press",
+                "type": "str",
+                "value": null
+              },
+              {
+                "key": "crimping pressure",
+                "type": "float",
+                "unit": null,
+                "value": null
+              }
+            ]
+          }
+        ],
+        "identifier": "",
+        "license": null,
+        "record_links": [
+          {
+            "direction": "out",
+            "name": "trial_for",
+            "record": 22450,
+            "term": null
+          }
+        ],
+        "roles": [
+          {
+            "role": "admin",
+            "subject_id": 57,
+            "subject_type": "group"
+          },
+          {
+            "role": "member",
+            "subject_id": 56,
+            "subject_type": "group"
+          }
+        ],
+        "tags": [],
+        "title": "[insert cell number from worksheet]",
+        "type": null
+      },
+      "description": "## Round Robin Study Part 2B \n\n### Motivation / Question: \nAre we all able to come to the same results, if we build coin cells from exactly the same materials? \n\n### General Idea: \nEach participating group obtains reference electrodes and electrolyte and uses this material to build own full cells in the 2032 coin cells format. The cells are then tested using the same standard protocol as in part A. \n\n### Task:  \nBuilt at least 4 identical coin cells using the reference electrodes and electrolyte.\n\nThe choice of the coin cell parts is up to you. If in doubt, we recommend parts made of SUS316L stainless steel. If no R2032 cells are available, R2025 or R2016 cells can likewise be built. The drying conditions of the electrodes are up to you. If in doubt, we recommend 130 °C and final pressure (<= 10^-4 mbar). The diameter of the electrodes is up to you. If in doubt, we recommend 16.0 / 16.0 mm. The amount of electrolyte is up to you, we recommend 140 µl. The choice of the separator is up to you. If in doubt, we recommend QMA (small sample enclosed with the material). \n\nTo obtain the best possible test results, determine the load for each NVP cathode and calculate the active mass and adjust the current accordingly. The content of pure NVP in the cathode is 80.4 wt%. The theoretical capacity of NVP is 117.6 mAh/g. The areal capacity should result to be about around 0.96 mAh/cm². Please note that you lose about 20% of the sodium ions when charging for the first time (irreversible losses in HC). We recommend taking these losses into account when calculating the currents, as shown above. Run cell tests to see if your full cells work properly and if you get the same result as everybody else. Use the same test protocol as stated above. \n\nOnce finished, **enter your metadata** below and **upload your test data files**:\n- **Feel free to add any comments to the description**\n- **Upload files after creating the Record.**\n- **Please also upload a sketch of your cell stack and components**",
+      "id": 234,
+      "identifier": "polis-referencesystem-part-2-b-sample",
+      "last_modified": "2024-12-09T12:17:06.115093+00:00",
+      "plain_description": "Round Robin Study Part 2B Motivation / Question: Are we all able to come to the same results, if we build coin cells from exactly the same materials? General Idea: Each participating group obtains reference electrodes and electrolyte and uses this material to build own full cells in the 2032 coin cells format. The cells are then tested using the same standard protocol as in part A. Task: Built at least 4 identical coin cells using the reference electrodes and electrolyte. The choice of the coin cell parts is up to you. If in doubt, we recommend parts made of SUS316L stainless steel. If no R2032 cells are available, R2025 or R2016 cells can likewise be built. The drying conditions of the electrodes are up to you. If in doubt, we recommend 130 °C and final pressure (<= 10^-4 mbar). The diameter of the electrodes is up to you. If in doubt, we recommend 16.0 / 16.0 mm. The amount of electrolyte is up to you, we recommend 140 µl. The choice of the separator is up to you. If in doubt, we recommend QMA (small sample enclosed with the material). To obtain the best possible test results, determine the load for each NVP cathode and calculate the active mass and adjust the current accordingly. The content of pure NVP in the cathode is 80.4 wt%. The theoretical capacity of NVP is 117.6 mAh/g. The areal capacity should result to be about around 0.96 mAh/cm². Please note that you lose about 20% of the sodium ions when charging for the first time (irreversible losses in HC). We recommend taking these losses into account when calculating the currents, as shown above. Run cell tests to see if your full cells work properly and if you get the same result as everybody else. Use the same test protocol as stated above. Once finished, enter your metadata below and upload your test data files: Feel free to add any comments to the description Upload files after creating the Record. Please also upload a sketch of your cell stack and components",
+      "state": "active",
+      "title": "POLiS-ReferenceSystem-Part-2-B-Sample",
+      "type": "record",
+      "visibility": "public"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/templates/233/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/templates/233/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/templates/233",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/templates/233"
+      },
+      "_links": {
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/233/roles/groups",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/templates/233/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/templates/233",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/233/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/templates/233"
+      },
+      "created_at": "2024-06-17T16:25:56.131890+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/232/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/232/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/232/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/232/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/232",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/232/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/232"
+        },
+        "displayname": "Arnd Koeppe",
+        "id": 232,
+        "identity": {
+          "type": "ldap",
+          "username": "akoeppe"
+        },
+        "orcid": "0000-0002-4833-1306",
+        "state": "active"
+      },
+      "data": {
+        "collections": [
+          391
+        ],
+        "description": "# Comments\n- Comment 1\n- Comment 2\n- Comment 3",
+        "extras": [
+          {
+            "key": "Metadata",
+            "type": "dict",
+            "value": [
+              {
+                "key": "cell id",
+                "type": "str",
+                "validation": {
+                  "required": true
+                },
+                "value": null
+              },
+              {
+                "key": "type of cycler",
+                "type": "str",
+                "validation": {
+                  "required": true
+                },
+                "value": null
+              },
+              {
+                "key": "current range",
+                "type": "dict",
+                "value": [
+                  {
+                    "key": "minimum current",
+                    "type": "float",
+                    "unit": "mA",
+                    "validation": {
+                      "required": true
+                    },
+                    "value": null
+                  },
+                  {
+                    "key": "maximum current",
+                    "type": "float",
+                    "unit": "mA",
+                    "validation": {
+                      "required": true
+                    },
+                    "value": null
+                  }
+                ]
+              },
+              {
+                "key": "cell holder and contacts (please upload picture)",
+                "type": "str",
+                "validation": {
+                  "required": true
+                },
+                "value": null
+              },
+              {
+                "key": "formation time and date (CET)",
+                "type": "date",
+                "validation": {
+                  "required": true
+                },
+                "value": null
+              },
+              {
+                "key": "cycling time and date (CET)",
+                "type": "date",
+                "validation": {
+                  "required": true
+                },
+                "value": null
+              },
+              {
+                "key": "test temperature",
+                "type": "float",
+                "unit": "°C",
+                "validation": {
+                  "required": true
+                },
+                "value": null
+              },
+              {
+                "key": "temperature control",
+                "type": "str",
+                "validation": {
+                  "options": [
+                    "Climatic chamber/cabinet",
+                    "Climatic room",
+                    "individually cooled",
+                    "none",
+                    "other (please describe in descriptions)"
+                  ],
+                  "required": true
+                },
+                "value": null
+              }
+            ]
+          }
+        ],
+        "identifier": "",
+        "license": null,
+        "record_links": [
+          {
+            "direction": "out",
+            "name": "trial_for",
+            "record": 22450,
+            "term": null
+          }
+        ],
+        "roles": [
+          {
+            "role": "admin",
+            "subject_id": 57,
+            "subject_type": "group"
+          },
+          {
+            "role": "member",
+            "subject_id": 56,
+            "subject_type": "group"
+          }
+        ],
+        "tags": [],
+        "title": "[insert cell number from worksheet]",
+        "type": null
+      },
+      "description": "## Round Robin Study Part 2A \n\n### Motivation / Question: \nDo we all get the same testing results from the same type of Coin Cells? \n\n### General Idea: \nEach participating group obtains NVP/C vs. HC full-type coin cells (type R2032), brings them to their own battery test lab, and carries out a clearly defined test program. The results are then compared.\nInformation on the coin cells: \nCoin cells were assembled using the POLiS reference electrodes (NVP/C and Hard Carbon) and reference electrolyte. Coin cells were assembled at KIT-BATEC on 17 June 2024 in an Ar-filled glovebox. Electrodes and separators were dried under vacuum at 130 °C for 10 h. Both cathode (NVP/C) and anode (HC) have a diameter of 16.00 mm. The separator (QMA-glass fibre) has a diameter of 16.8 mm. The metal spacer has a thickness of 1.00 mm. Cell parts are from Hohsen Corp. (Japan) and are made of SUS316L stainless steel. 140 µl of electrolyte (1M NaPF6 in EC/PC) was used in each cell. The cells were cleaned with isopropanol after assembly. The cathode (positive electrode) is at the bottom of the cell. The Hard Carbon anode (negative electrode) is connected to the top (lid) of the cell. The nominal capacity ( = discharge capacity) of the cells is 1.6 mAh (first charge ~ 2.0 mAh, ICE ~ 80%). \n\n### Task:  \nRun a cell test and check whether you get the same result as everybody else. The cell tests should be started on 20 June, and at the latest on 21 June.\n\nThe voltage window is 2.3 to 3.9 V.\n\nThe test currents are: 0.5 C = 0.8 mA, 0.1 C = 0.16 mA, 0.05 C = 0.08 mA\n\n1. Cell formation: 4 cycles with a CCCV charge step (constant current at 0.1 C, followed by constant voltage at 3.9 V until I < 0.05 C) and CC discharge step to 2.3 V (0.1C) \n2. Cycling stability test: 100 cycles with a CCCV charge step (CC at 0.5 C, CV until I < 0.1 C) and CC discharge step (0.5 C) \nFor the sake of comparability and better data handling, the data for the formation and cycling stability test should be uploaded separately. \n\nOnce finished, **enter your metadata** below and **upload your test data files**:\n- **Feel free to add any comments to the description**\n- **Upload files after creating the Record.**",
+      "id": 233,
+      "identifier": "polis-referencesystem-part-2-a-sample",
+      "last_modified": "2024-12-09T12:16:20.043766+00:00",
+      "plain_description": "Round Robin Study Part 2A Motivation / Question: Do we all get the same testing results from the same type of Coin Cells? General Idea: Each participating group obtains NVP/C vs. HC full-type coin cells (type R2032), brings them to their own battery test lab, and carries out a clearly defined test program. The results are then compared. Information on the coin cells: Coin cells were assembled using the POLiS reference electrodes (NVP/C and Hard Carbon) and reference electrolyte. Coin cells were assembled at KIT-BATEC on 17 June 2024 in an Ar-filled glovebox. Electrodes and separators were dried under vacuum at 130 °C for 10 h. Both cathode (NVP/C) and anode (HC) have a diameter of 16.00 mm. The separator (QMA-glass fibre) has a diameter of 16.8 mm. The metal spacer has a thickness of 1.00 mm. Cell parts are from Hohsen Corp. (Japan) and are made of SUS316L stainless steel. 140 µl of electrolyte (1M NaPF6 in EC/PC) was used in each cell. The cells were cleaned with isopropanol after assembly. The cathode (positive electrode) is at the bottom of the cell. The Hard Carbon anode (negative electrode) is connected to the top (lid) of the cell. The nominal capacity ( = discharge capacity) of the cells is 1.6 mAh (first charge ~ 2.0 mAh, ICE ~ 80%). Task: Run a cell test and check whether you get the same result as everybody else. The cell tests should be started on 20 June, and at the latest on 21 June. The voltage window is 2.3 to 3.9 V. The test currents are: 0.5 C = 0.8 mA, 0.1 C = 0.16 mA, 0.05 C = 0.08 mA Cell formation: 4 cycles with a CCCV charge step (constant current at 0.1 C, followed by constant voltage at 3.9 V until I < 0.05 C) and CC discharge step to 2.3 V (0.1C) Cycling stability test: 100 cycles with a CCCV charge step (CC at 0.5 C, CV until I < 0.1 C) and CC discharge step (0.5 C) For the sake of comparability and better data handling, the data for the formation and cycling stability test should be uploaded separately. Once finished, enter your metadata below and upload your test data files: Feel free to add any comments to the description Upload files after creating the Record.",
+      "state": "active",
+      "title": "POLiS-ReferenceSystem-Part-2-A-Sample",
+      "type": "record",
+      "visibility": "public"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/templates/194/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/templates/194/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/templates/194",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/templates/194"
+      },
+      "_links": {
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/194/roles/groups",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/templates/194/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/templates/194",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/194/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/templates/194"
+      },
+      "created_at": "2023-07-10T11:05:14.311721+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/158/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/158/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/158/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/158/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/158",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/158/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/158"
+        },
+        "displayname": "Deepalaxmi Rajagopal",
+        "id": 158,
+        "identity": {
+          "type": "ldap",
+          "username": "drajagopal"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "data": {
+        "collections": [],
+        "description": "... Enter a list of bullet points and/or an abstract text ...",
+        "extras": [
+          {
+            "key": "paper_title",
+            "type": "str",
+            "value": null
+          },
+          {
+            "key": "Journal",
+            "type": "dict",
+            "value": [
+              {
+                "key": "name",
+                "type": "str",
+                "value": null
+              },
+              {
+                "key": "publicationYear",
+                "type": "date",
+                "value": null
+              }
+            ]
+          },
+          {
+            "key": "author",
+            "type": "dict",
+            "value": [
+              {
+                "key": "name",
+                "type": "str",
+                "value": null
+              },
+              {
+                "key": "orcid_id",
+                "type": "str",
+                "value": null
+              },
+              {
+                "key": "firstAuthor",
+                "type": "bool",
+                "value": null
+              }
+            ]
+          }
+        ],
+        "identifier": "",
+        "license": null,
+        "roles": [
+          {
+            "role": "member",
+            "subject_id": 1,
+            "subject_type": "group"
+          }
+        ],
+        "tags": [],
+        "title": "",
+        "type": null
+      },
+      "description": "",
+      "id": 194,
+      "identifier": "polis_template_for_datapublishing",
+      "last_modified": "2023-10-24T08:29:42.621633+00:00",
+      "plain_description": "",
+      "state": "active",
+      "title": "POLiS_template_for_datapublishing",
+      "type": "record",
+      "visibility": "public"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/templates/201/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/templates/201/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/templates/201",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/templates/201"
+      },
+      "_links": {
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/201/roles/groups",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/templates/201/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/templates/201",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/201/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/templates/201"
+      },
+      "created_at": "2023-07-21T07:17:45.667492+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/187/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/187/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/187/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/187/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/187",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/187/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/187"
+        },
+        "displayname": "Laurin Derr",
+        "id": 187,
+        "identity": {
+          "type": "ldap",
+          "username": "lderr"
+        },
+        "orcid": "0000-0003-0681-3769",
+        "state": "active"
+      },
+      "data": {
+        "collections": [
+          319
+        ],
+        "description": "**Figure Caption**\n\nAdd your image files as .tiff or .png (300 dpi) and the figure caption.\n\n**Data Files Description**\n\nAdd your corresponding data files as .txt or .csv and briefly describe their content.\n\nAdd relevant \"extra metadata\", which is needed for your method.",
+        "extras": [
+          {
+            "key": "Chapter number",
+            "type": "float",
+            "unit": null,
+            "value": null
+          },
+          {
+            "key": "Principal Investigator",
+            "type": "str",
+            "value": null
+          },
+          {
+            "key": "Institute",
+            "type": "str",
+            "value": null
+          },
+          {
+            "key": "University",
+            "type": "str",
+            "value": null
+          },
+          {
+            "key": "Method",
+            "type": "dict",
+            "value": [
+              {
+                "key": "Name",
+                "type": "str",
+                "value": null
+              }
+            ]
+          }
+        ],
+        "identifier": "",
+        "license": null,
+        "roles": [],
+        "tags": [],
+        "title": "Figure ##",
+        "type": "figure_data"
+      },
+      "description": "Template for the figure data for the figures of the Multiscale Investigations paper.",
+      "id": 201,
+      "identifier": "multiscale-figure-data",
+      "last_modified": "2023-07-21T10:06:54.676263+00:00",
+      "plain_description": "Template for the figure data for the figures of the Multiscale Investigations paper.",
+      "state": "active",
+      "title": "Multiscale Figure Data",
+      "type": "record",
+      "visibility": "public"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/templates/186/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/templates/186/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/templates/186",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/templates/186"
+      },
+      "_links": {
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/186/roles/groups",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/templates/186/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/templates/186",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/templates/186/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/templates/186"
+      },
+      "created_at": "2023-06-26T12:36:48.186215+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/199/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/199/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/199/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/199/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/199",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/199/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/199"
+        },
+        "displayname": "Satish Kolli",
+        "id": 199,
+        "identity": {
+          "type": "ldap",
+          "username": "skolli"
+        },
+        "orcid": "0000-0003-3513-3092",
+        "state": "active"
+      },
+      "data": {
+        "collections": [
+          272
+        ],
+        "description": "Q1: Description of the use case (3 lines) : \n\n---\n\nA1:\n\n---\n\n\n\n\n\n\n\n\n\nExplanation of the terms used below in extra metadata: \n\n---\n\n\n**TimeSpan**:\nThis is the duration of the situation to be simulated or it describes the considered time interval for the use case. This is not the same as the computational times.\n\n**Geometry**:\nDescribes the considered system geometry for the simulation. \n\n**Material**:\nDescribes the considered material for the simulation. Or a description of the material to be simulated.\n\n\n",
+        "extras": [
+          {
+            "key": "ResearcherName",
+            "type": "str",
+            "value": "Huy Sy Nguyen"
+          },
+          {
+            "key": "WorkpackageName",
+            "type": "str",
+            "value": "X4"
+          },
+          {
+            "key": "Method",
+            "type": "str",
+            "value": "Monte Carlo simulation method"
+          },
+          {
+            "key": "Material",
+            "type": "str",
+            "value": "Na insertion in Hard Carbon"
+          },
+          {
+            "key": "TimeSpan",
+            "type": "float",
+            "unit": "Sec",
+            "value": null
+          },
+          {
+            "key": "Geometry",
+            "type": "str",
+            "value": "Microstructure of Hard Carbon"
+          }
+        ],
+        "identifier": "onto4polis_researchtask_huynguyen",
+        "license": null,
+        "roles": [
+          {
+            "role": "editor",
+            "subject_id": 199,
+            "subject_type": "user"
+          }
+        ],
+        "tags": [],
+        "title": "User case aspect-MPF",
+        "type": "researchtask"
+      },
+      "description": "",
+      "id": 186,
+      "identifier": "test-rec-from-tem",
+      "last_modified": "2023-06-26T12:38:02.127715+00:00",
+      "plain_description": "",
+      "state": "active",
+      "title": "test-rec-from-tem",
+      "type": "record",
+      "visibility": "private"
+    }
+  ]
+}

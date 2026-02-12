@@ -1,0 +1,91 @@
+{
+  "_actions": {
+    "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/records/25094/roles/groups",
+    "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/records/25094/roles/users",
+    "delete": "https://kadi4mat.postlithiumstorage.org/api/records/25094",
+    "edit": "https://kadi4mat.postlithiumstorage.org/api/records/25094",
+    "link_collection": "https://kadi4mat.postlithiumstorage.org/api/records/25094/collections",
+    "link_record": "https://kadi4mat.postlithiumstorage.org/api/records/25094/records",
+    "new_upload": "https://kadi4mat.postlithiumstorage.org/api/records/25094/uploads"
+  },
+  "_links": {
+    "collections": "https://kadi4mat.postlithiumstorage.org/api/records/25094/collections",
+    "download_files": "https://kadi4mat.postlithiumstorage.org/api/records/25094/files/download",
+    "file_revisions": "https://kadi4mat.postlithiumstorage.org/api/records/25094/files/revisions",
+    "files": "https://kadi4mat.postlithiumstorage.org/api/records/25094/files",
+    "group_roles": "https://kadi4mat.postlithiumstorage.org/api/records/25094/roles/groups",
+    "records_from": "https://kadi4mat.postlithiumstorage.org/api/records/25094/records?direction=in",
+    "records_to": "https://kadi4mat.postlithiumstorage.org/api/records/25094/records?direction=out",
+    "revisions": "https://kadi4mat.postlithiumstorage.org/api/records/25094/revisions",
+    "self": "https://kadi4mat.postlithiumstorage.org/api/records/25094",
+    "uploads": "https://kadi4mat.postlithiumstorage.org/api/records/25094/uploads",
+    "user_roles": "https://kadi4mat.postlithiumstorage.org/api/records/25094/roles/users",
+    "view": "https://kadi4mat.postlithiumstorage.org/records/25094"
+  },
+  "created_at": "2026-02-11T11:22:22.341206+00:00",
+  "creator": {
+    "_links": {
+      "collections": "https://kadi4mat.postlithiumstorage.org/api/users/89/collections",
+      "groups": "https://kadi4mat.postlithiumstorage.org/api/users/89/groups",
+      "identities": "https://kadi4mat.postlithiumstorage.org/api/users/89/identities",
+      "records": "https://kadi4mat.postlithiumstorage.org/api/users/89/records",
+      "self": "https://kadi4mat.postlithiumstorage.org/api/users/89",
+      "templates": "https://kadi4mat.postlithiumstorage.org/api/users/89/templates",
+      "view": "https://kadi4mat.postlithiumstorage.org/users/89"
+    },
+    "created_at": "2020-11-23T15:31:42.526335+00:00",
+    "displayname": "Frieder Scheiba",
+    "id": 89,
+    "identity": {
+      "email": "frieder.scheiba@kit.edu",
+      "email_confirmed": true,
+      "type": "ldap",
+      "username": "fscheiba"
+    },
+    "orcid": null,
+    "state": "active"
+  },
+  "description": "## About this record\n\nThis is a test markdown description fot the **Test Record - Dummy Sample**",
+  "extras": [
+    {
+      "key": "project",
+      "type": "dict",
+      "value": [
+        {
+          "key": "name",
+          "type": "str",
+          "value": "Dummy Project"
+        }
+      ]
+    },
+    {
+      "key": "sample",
+      "type": "dict",
+      "value": [
+        {
+          "key": "name",
+          "type": "str",
+          "value": "Test Record - Dummy Sample"
+        },
+        {
+          "key": "type",
+          "type": "str",
+          "value": "active material"
+        }
+      ]
+    }
+  ],
+  "id": 25094,
+  "identifier": "test-record-dummy-sample",
+  "last_modified": "2026-02-11T11:37:41.181564+00:00",
+  "license": "AFL-3.0",
+  "plain_description": "About this record This is a test markdown description fot the Test Record - Dummy Sample",
+  "state": "active",
+  "tags": [
+    "active material",
+    "sample"
+  ],
+  "title": "Test Record - Dummy Sample",
+  "type": "active_material",
+  "visibility": "private"
+}

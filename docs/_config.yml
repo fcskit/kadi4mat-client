@@ -1,0 +1,62 @@
+# GitHub Pages Configuration for Kadi4Mat TypeScript Client
+theme: jekyll-theme-cayman
+title: Kadi4Mat TypeScript Client
+description: TypeScript client library for the Kadi4Mat REST API
+show_downloads: true
+github:
+  repository_url: https://github.com/fcskit/kadi4mat-client
+  is_project_page: true
+  owner_name: fcskit
+
+# Navigation
+navigation:
+  - title: Getting Started
+    url: /user/getting-started.html
+  - title: API Reference
+    url: /api/
+  - title: Examples
+    url: /examples/
+  - title: Developer Docs
+    url: /developer/public/
+
+# Exclude files from GitHub Pages
+exclude:
+  # Internal developer documentation (hidden from public site)
+  - developer/API-STRUCTURE-FINDINGS.md
+  - developer/CONFIGURATION.md
+  - developer/FRONTMATTER-MAPPING-STRATEGY.md
+  - developer/MAPPING-IMPLEMENTATION-COMPLETE.md
+  - developer/PROJECT-STATUS.md
+  - developer/RECORD-CREATION-TEST.md
+  - developer/SUCCESSFUL-FIX.md
+  - developer/TYPE-FIXES-SUMMARY.md
+  # Build outputs
+  - dist/
+  # Node modules
+  - node_modules/
+  # Test files
+  - tests/
+  - test-query-records.ts
+  # Scripts
+  - scripts/
+  # System files
+  - .DS_Store
+  - "*.json"
+  - ".eslintrc*"
+  - ".prettier*"
+  - ".env*"
+
+# Markdown settings
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  hard_wrap: false
+
+# Plugin settings
+plugins:
+  - jekyll-relative-links
+
+relative_links:
+  enabled: true
+  collections: true

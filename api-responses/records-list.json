@@ -1,0 +1,2061 @@
+{
+  "_actions": {
+    "new_record": "https://kadi4mat.postlithiumstorage.org/api/records"
+  },
+  "_pagination": {
+    "_links": {
+      "next": "https://kadi4mat.postlithiumstorage.org/api/records?page=2&per_page=10&query=&extras=%5B%5D&sort=_score&visibility=&explicit_permissions=False&child_collections=False&tag_operator=or&instance=",
+      "self": "https://kadi4mat.postlithiumstorage.org/api/records?page=1&per_page=10&query=&extras=%5B%5D&sort=_score&visibility=&explicit_permissions=False&child_collections=False&tag_operator=or&instance="
+    },
+    "page": 1,
+    "per_page": 10,
+    "total_items": 1088,
+    "total_pages": 109
+  },
+  "items": [
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/records/24880/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/records/24880/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/records/24880",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/records/24880",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/records/24880/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/records/24880/records",
+        "new_upload": "https://kadi4mat.postlithiumstorage.org/api/records/24880/uploads"
+      },
+      "_links": {
+        "collections": "https://kadi4mat.postlithiumstorage.org/api/records/24880/collections",
+        "download_files": "https://kadi4mat.postlithiumstorage.org/api/records/24880/files/download",
+        "file_revisions": "https://kadi4mat.postlithiumstorage.org/api/records/24880/files/revisions",
+        "files": "https://kadi4mat.postlithiumstorage.org/api/records/24880/files",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/records/24880/roles/groups",
+        "records_from": "https://kadi4mat.postlithiumstorage.org/api/records/24880/records?direction=in",
+        "records_to": "https://kadi4mat.postlithiumstorage.org/api/records/24880/records?direction=out",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/records/24880/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/records/24880",
+        "uploads": "https://kadi4mat.postlithiumstorage.org/api/records/24880/uploads",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/records/24880/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/records/24880"
+      },
+      "created_at": "2026-01-07T14:42:20.559483+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/281/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/281/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/281/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/281/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/281",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/281/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/281"
+        },
+        "displayname": "LM16 Battler",
+        "id": 281,
+        "identity": {
+          "type": "ldap",
+          "username": "lbattler"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "description": "XRD upload of Mo_LaB6_T which was measured 20260107. The file was measured using a Kα1-wavelength of 0.709300 Å.",
+      "extras": [
+        {
+          "key": "File parameter",
+          "type": "dict",
+          "value": [
+            {
+              "key": "File",
+              "type": "str",
+              "value": "1_20260107_01.raw"
+            },
+            {
+              "key": "Title",
+              "type": "str",
+              "value": "Mo_LaB6_T"
+            },
+            {
+              "key": "Created at",
+              "type": "date",
+              "value": "2026-01-07T14:41:00+00:00"
+            },
+            {
+              "key": "Created by",
+              "type": "str",
+              "value": "Powdat"
+            }
+          ]
+        },
+        {
+          "key": "Instrument parameter",
+          "type": "dict",
+          "value": [
+            {
+              "key": "Mode",
+              "type": "str",
+              "value": "Transmission"
+            },
+            {
+              "key": "Monochromator",
+              "type": "str",
+              "value": "Curved Germanium (111)"
+            },
+            {
+              "key": "X-Rays source",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Target",
+                  "type": "str",
+                  "value": "Molybdenum"
+                },
+                {
+                  "key": "Kα1-wavelength",
+                  "type": "float",
+                  "unit": "Å",
+                  "value": 0.7093
+                }
+              ]
+            },
+            {
+              "key": "Generator",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Voltage",
+                  "type": "int",
+                  "unit": "kV",
+                  "value": 50
+                },
+                {
+                  "key": "Current",
+                  "type": "int",
+                  "unit": "mA",
+                  "value": 40
+                }
+              ]
+            },
+            {
+              "key": "Detector",
+              "type": "str",
+              "value": "MYTHEN"
+            }
+          ]
+        },
+        {
+          "key": "Range 1 from 1",
+          "type": "dict",
+          "value": [
+            {
+              "key": "Scan mode",
+              "type": "str",
+              "value": "Transmission"
+            },
+            {
+              "key": "Scan type",
+              "type": "str",
+              "value": "2Theta:Omega"
+            },
+            {
+              "key": "PSD mode",
+              "type": "str",
+              "value": "Moving / Fixed Omega"
+            },
+            {
+              "key": "2Theta",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Begin",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 8
+                },
+                {
+                  "key": "End",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 51.035
+                },
+                {
+                  "key": "Step",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 0.015
+                }
+              ]
+            },
+            {
+              "key": "Omega",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Begin",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 4
+                },
+                {
+                  "key": "End",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 25.517
+                },
+                {
+                  "key": "Step",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 0.007
+                }
+              ]
+            },
+            {
+              "key": "Detector settings",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Time / step",
+                  "type": "float",
+                  "unit": "s",
+                  "value": 40
+                },
+                {
+                  "key": "PSD time",
+                  "type": "float",
+                  "unit": "s/step",
+                  "value": 4.444444444444445
+                }
+              ]
+            },
+            {
+              "key": "Data collection",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Start",
+                  "type": "date",
+                  "value": "2026-01-07T14:41:00+00:00"
+                },
+                {
+                  "key": "End",
+                  "type": "date",
+                  "value": "2026-01-07T14:44:00+00:00"
+                }
+              ]
+            },
+            {
+              "key": "Result information",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Number of data points",
+                  "type": "int",
+                  "unit": "points",
+                  "value": 2870
+                },
+                {
+                  "key": "Min. intensity",
+                  "type": "int",
+                  "unit": "counts",
+                  "value": 0
+                },
+                {
+                  "key": "Max. intensity",
+                  "type": "int",
+                  "unit": "counts",
+                  "value": 1313
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": 24880,
+      "identifier": "20260107_xrd_stoestadip_mo_calib_3",
+      "last_modified": "2026-02-11T13:31:28.262401+00:00",
+      "license": null,
+      "plain_description": "XRD upload of Mo_LaB6_T which was measured 20260107. The file was measured using a Kα1-wavelength of 0.709300 Å.",
+      "state": "active",
+      "tags": [
+        "measurement",
+        "mo",
+        "stadip",
+        "stoe",
+        "xrd"
+      ],
+      "title": "XRD of Mo_LaB6_T",
+      "type": "calibration",
+      "visibility": "private"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/records/21702/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/records/21702/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/records/21702",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/records/21702",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/records/21702/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/records/21702/records",
+        "new_upload": "https://kadi4mat.postlithiumstorage.org/api/records/21702/uploads"
+      },
+      "_links": {
+        "collections": "https://kadi4mat.postlithiumstorage.org/api/records/21702/collections",
+        "download_files": "https://kadi4mat.postlithiumstorage.org/api/records/21702/files/download",
+        "file_revisions": "https://kadi4mat.postlithiumstorage.org/api/records/21702/files/revisions",
+        "files": "https://kadi4mat.postlithiumstorage.org/api/records/21702/files",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/records/21702/roles/groups",
+        "records_from": "https://kadi4mat.postlithiumstorage.org/api/records/21702/records?direction=in",
+        "records_to": "https://kadi4mat.postlithiumstorage.org/api/records/21702/records?direction=out",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/records/21702/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/records/21702",
+        "uploads": "https://kadi4mat.postlithiumstorage.org/api/records/21702/uploads",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/records/21702/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/records/21702"
+      },
+      "created_at": "2023-09-05T10:38:58.236110+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/39/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/39/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/39/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/39/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/39",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/39/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/39"
+        },
+        "displayname": "Adam Reupert",
+        "id": 39,
+        "identity": {
+          "type": "ldap",
+          "username": "areupert"
+        },
+        "orcid": "0000-0003-2238-9670",
+        "state": "active"
+      },
+      "description": "Stoe XRD: \nBesides capillary (Debye Scherrer mode), this instrument is capable of doing transmission (after modifications also reflection) measurements. A special usage of the transmission mode is for collecting *in-situ* data of coin cells with a special holder. For the In-situ measurements, the instrument is coupled with a Gamry-1010 potentiostat. For doing large batches of transmission sample measurements, an automatic sample changer is installed. For diffration used radiations are silver K-alpha-1 (left side) and Molybdenum K-alpha-1 (right side).",
+      "extras": [
+        {
+          "key": "Device info",
+          "type": "dict",
+          "value": [
+            {
+              "key": "Instrument type",
+              "type": "str",
+              "value": "Powder XRD"
+            },
+            {
+              "key": "Model",
+              "type": "str",
+              "value": "Stadi P"
+            },
+            {
+              "key": "Manufacturer",
+              "type": "str",
+              "value": "Stoe"
+            },
+            {
+              "key": "Portable",
+              "type": "bool",
+              "value": false
+            },
+            {
+              "key": "Left cabinet",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Target",
+                  "type": "str",
+                  "value": "Silver"
+                },
+                {
+                  "key": "Generator",
+                  "type": "dict",
+                  "value": [
+                    {
+                      "key": "X-Ray tube voltage",
+                      "type": "int",
+                      "unit": "kV",
+                      "value": 40
+                    },
+                    {
+                      "key": "X-Ray tube current",
+                      "type": "int",
+                      "unit": "mA",
+                      "value": 40
+                    }
+                  ]
+                },
+                {
+                  "key": "Monocromator",
+                  "type": "str",
+                  "value": "Germanium 111"
+                },
+                {
+                  "key": "Characteristic radiation used",
+                  "type": "str",
+                  "value": "Kalpha1"
+                },
+                {
+                  "key": "Geometry",
+                  "type": "dict",
+                  "value": [
+                    {
+                      "key": "Debye-Scherrer (capillary)",
+                      "type": "bool",
+                      "value": true
+                    },
+                    {
+                      "key": "Transmission",
+                      "type": "bool",
+                      "value": true
+                    },
+                    {
+                      "key": "Insitu",
+                      "type": "bool",
+                      "value": true
+                    },
+                    {
+                      "key": "Bragg-Brentano (reflection)",
+                      "type": "bool",
+                      "value": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "key": "Right cabinet",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Target",
+                  "type": "str",
+                  "value": "Molybdenum"
+                },
+                {
+                  "key": "Generator",
+                  "type": "dict",
+                  "value": [
+                    {
+                      "key": "X-Ray tube voltage",
+                      "type": "int",
+                      "unit": "kV",
+                      "value": 50
+                    },
+                    {
+                      "key": "X-Ray tube current",
+                      "type": "int",
+                      "unit": "mA",
+                      "value": 40
+                    }
+                  ]
+                },
+                {
+                  "key": "Monocromator",
+                  "type": "str",
+                  "value": "Germanium 111"
+                },
+                {
+                  "key": "Characteristic radiation used",
+                  "type": "str",
+                  "value": "Kalpha1"
+                },
+                {
+                  "key": "Geometry",
+                  "type": "dict",
+                  "value": [
+                    {
+                      "key": "Debye-Scherrer (capillary)",
+                      "type": "bool",
+                      "value": true
+                    },
+                    {
+                      "key": "Transmission",
+                      "type": "bool",
+                      "value": true
+                    },
+                    {
+                      "key": "Insitu",
+                      "type": "bool",
+                      "value": true
+                    },
+                    {
+                      "key": "Bragg-Brentano (reflection)",
+                      "type": "bool",
+                      "value": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "Software",
+          "type": "dict",
+          "value": [
+            {
+              "key": "Application",
+              "type": "str",
+              "value": "WinXPOW"
+            },
+            {
+              "key": "Version",
+              "type": "str",
+              "value": "3.21.2"
+            }
+          ]
+        },
+        {
+          "key": "Location",
+          "type": "dict",
+          "value": [
+            {
+              "key": "Building",
+              "type": "str",
+              "value": "Lise-Meitner-Straße 16"
+            },
+            {
+              "key": "Room",
+              "type": "str",
+              "value": "Physics Room II"
+            }
+          ]
+        },
+        {
+          "key": "Purchased by",
+          "type": "str",
+          "value": "POLiS"
+        }
+      ],
+      "id": 21702,
+      "identifier": "stoe_stadi_p_xrd_instrument_lm16_0001",
+      "last_modified": "2026-02-11T13:31:27.943665+00:00",
+      "license": null,
+      "plain_description": "Stoe XRD: Besides capillary (Debye Scherrer mode), this instrument is capable of doing transmission (after modifications also reflection) measurements. A special usage of the transmission mode is for collecting in-situ data of coin cells with a special holder. For the In-situ measurements, the instrument is coupled with a Gamry-1010 potentiostat. For doing large batches of transmission sample measurements, an automatic sample changer is installed. For diffration used radiations are silver K-alpha-1 (left side) and Molybdenum K-alpha-1 (right side).",
+      "state": "active",
+      "tags": [
+        "ag",
+        "capillary",
+        "debye-scherrer",
+        "insitu",
+        "instrument",
+        "lm16",
+        "mo",
+        "molybdenum",
+        "powder diffractometer",
+        "silver",
+        "stoe",
+        "transmission",
+        "xrd"
+      ],
+      "title": "Stoe StadiP XRD-Instrument (LM16)",
+      "type": "device",
+      "visibility": "public"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/records/25094/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/records/25094/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/records/25094",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/records/25094",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/records/25094/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/records/25094/records",
+        "new_upload": "https://kadi4mat.postlithiumstorage.org/api/records/25094/uploads"
+      },
+      "_links": {
+        "collections": "https://kadi4mat.postlithiumstorage.org/api/records/25094/collections",
+        "download_files": "https://kadi4mat.postlithiumstorage.org/api/records/25094/files/download",
+        "file_revisions": "https://kadi4mat.postlithiumstorage.org/api/records/25094/files/revisions",
+        "files": "https://kadi4mat.postlithiumstorage.org/api/records/25094/files",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/records/25094/roles/groups",
+        "records_from": "https://kadi4mat.postlithiumstorage.org/api/records/25094/records?direction=in",
+        "records_to": "https://kadi4mat.postlithiumstorage.org/api/records/25094/records?direction=out",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/records/25094/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/records/25094",
+        "uploads": "https://kadi4mat.postlithiumstorage.org/api/records/25094/uploads",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/records/25094/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/records/25094"
+      },
+      "created_at": "2026-02-11T11:22:22.341206+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/89/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/89/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/89/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/89/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/89",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/89/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/89"
+        },
+        "created_at": "2020-11-23T15:31:42.526335+00:00",
+        "displayname": "Frieder Scheiba",
+        "id": 89,
+        "identity": {
+          "email": "frieder.scheiba@kit.edu",
+          "email_confirmed": true,
+          "type": "ldap",
+          "username": "fscheiba"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "description": "## About this record\n\nThis is a test markdown description fot the **Test Record - Dummy Sample**",
+      "extras": [
+        {
+          "key": "project",
+          "type": "dict",
+          "value": [
+            {
+              "key": "name",
+              "type": "str",
+              "value": "Dummy Project"
+            }
+          ]
+        },
+        {
+          "key": "sample",
+          "type": "dict",
+          "value": [
+            {
+              "key": "name",
+              "type": "str",
+              "value": "Test Record - Dummy Sample"
+            },
+            {
+              "key": "type",
+              "type": "str",
+              "value": "active material"
+            }
+          ]
+        }
+      ],
+      "id": 25094,
+      "identifier": "test-record-dummy-sample",
+      "last_modified": "2026-02-11T11:37:41.181564+00:00",
+      "license": "AFL-3.0",
+      "plain_description": "About this record This is a test markdown description fot the Test Record - Dummy Sample",
+      "state": "active",
+      "tags": [
+        "active material",
+        "sample"
+      ],
+      "title": "Test Record - Dummy Sample",
+      "type": "active_material",
+      "visibility": "private"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/records/24903/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/records/24903/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/records/24903",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/records/24903",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/records/24903/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/records/24903/records",
+        "new_upload": "https://kadi4mat.postlithiumstorage.org/api/records/24903/uploads"
+      },
+      "_links": {
+        "collections": "https://kadi4mat.postlithiumstorage.org/api/records/24903/collections",
+        "download_files": "https://kadi4mat.postlithiumstorage.org/api/records/24903/files/download",
+        "file_revisions": "https://kadi4mat.postlithiumstorage.org/api/records/24903/files/revisions",
+        "files": "https://kadi4mat.postlithiumstorage.org/api/records/24903/files",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/records/24903/roles/groups",
+        "records_from": "https://kadi4mat.postlithiumstorage.org/api/records/24903/records?direction=in",
+        "records_to": "https://kadi4mat.postlithiumstorage.org/api/records/24903/records?direction=out",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/records/24903/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/records/24903",
+        "uploads": "https://kadi4mat.postlithiumstorage.org/api/records/24903/uploads",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/records/24903/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/records/24903"
+      },
+      "created_at": "2026-01-26T16:44:06.486182+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/281/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/281/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/281/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/281/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/281",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/281/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/281"
+        },
+        "displayname": "LM16 Battler",
+        "id": 281,
+        "identity": {
+          "type": "ldap",
+          "username": "lbattler"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "description": "XRD upload of Ag_LaB6_T which was measured 20260126. The file was measured using a Kα1-wavelength of 0.559407 Å.",
+      "extras": [
+        {
+          "key": "File parameter",
+          "type": "dict",
+          "value": [
+            {
+              "key": "File",
+              "type": "str",
+              "value": "1_20260126_02.raw"
+            },
+            {
+              "key": "Title",
+              "type": "str",
+              "value": "Ag_LaB6_T"
+            },
+            {
+              "key": "Created at",
+              "type": "date",
+              "value": "2026-01-26T16:29:00+00:00"
+            },
+            {
+              "key": "Created by",
+              "type": "str",
+              "value": "Powdat"
+            }
+          ]
+        },
+        {
+          "key": "Instrument parameter",
+          "type": "dict",
+          "value": [
+            {
+              "key": "Mode",
+              "type": "str",
+              "value": "Transmission"
+            },
+            {
+              "key": "Monochromator",
+              "type": "str",
+              "value": "Curved Germanium (111)"
+            },
+            {
+              "key": "X-Rays source",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Target",
+                  "type": "str",
+                  "value": "Silver"
+                },
+                {
+                  "key": "Kα1-wavelength",
+                  "type": "float",
+                  "unit": "Å",
+                  "value": 0.559407
+                }
+              ]
+            },
+            {
+              "key": "Generator",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Voltage",
+                  "type": "int",
+                  "unit": "kV",
+                  "value": 40
+                },
+                {
+                  "key": "Current",
+                  "type": "int",
+                  "unit": "mA",
+                  "value": 40
+                }
+              ]
+            },
+            {
+              "key": "Detector",
+              "type": "str",
+              "value": "MYTHEN"
+            }
+          ]
+        },
+        {
+          "key": "Range 1 from 1",
+          "type": "dict",
+          "value": [
+            {
+              "key": "Scan mode",
+              "type": "str",
+              "value": "Transmission"
+            },
+            {
+              "key": "Scan type",
+              "type": "str",
+              "value": "2Theta:Omega"
+            },
+            {
+              "key": "PSD mode",
+              "type": "str",
+              "value": "Moving / Fixed Omega"
+            },
+            {
+              "key": "2Theta",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Begin",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 7
+                },
+                {
+                  "key": "End",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 43.885
+                },
+                {
+                  "key": "Step",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 0.015
+                }
+              ]
+            },
+            {
+              "key": "Omega",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Begin",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 3.5
+                },
+                {
+                  "key": "End",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 21.942
+                },
+                {
+                  "key": "Step",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 0.007
+                }
+              ]
+            },
+            {
+              "key": "Detector settings",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Time / step",
+                  "type": "float",
+                  "unit": "s",
+                  "value": 360
+                },
+                {
+                  "key": "PSD time",
+                  "type": "float",
+                  "unit": "s/step",
+                  "value": 40
+                }
+              ]
+            },
+            {
+              "key": "Data collection",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Start",
+                  "type": "date",
+                  "value": "2026-01-26T16:29:00+00:00"
+                },
+                {
+                  "key": "End",
+                  "type": "date",
+                  "value": "2026-01-26T16:45:00+00:00"
+                }
+              ]
+            },
+            {
+              "key": "Result information",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Number of data points",
+                  "type": "int",
+                  "unit": "points",
+                  "value": 2460
+                },
+                {
+                  "key": "Min. intensity",
+                  "type": "int",
+                  "unit": "counts",
+                  "value": 42
+                },
+                {
+                  "key": "Max. intensity",
+                  "type": "int",
+                  "unit": "counts",
+                  "value": 7290
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": 24903,
+      "identifier": "20260126_xrd_stoestadip_ag_calib_16",
+      "last_modified": "2026-01-26T16:44:24.868354+00:00",
+      "license": null,
+      "plain_description": "XRD upload of Ag_LaB6_T which was measured 20260126. The file was measured using a Kα1-wavelength of 0.559407 Å.",
+      "state": "active",
+      "tags": [
+        "ag",
+        "measurement",
+        "stadip",
+        "stoe",
+        "xrd"
+      ],
+      "title": "XRD of Ag_LaB6_T",
+      "type": "calibration",
+      "visibility": "private"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/records/24887/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/records/24887/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/records/24887",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/records/24887",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/records/24887/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/records/24887/records",
+        "new_upload": "https://kadi4mat.postlithiumstorage.org/api/records/24887/uploads"
+      },
+      "_links": {
+        "collections": "https://kadi4mat.postlithiumstorage.org/api/records/24887/collections",
+        "download_files": "https://kadi4mat.postlithiumstorage.org/api/records/24887/files/download",
+        "file_revisions": "https://kadi4mat.postlithiumstorage.org/api/records/24887/files/revisions",
+        "files": "https://kadi4mat.postlithiumstorage.org/api/records/24887/files",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/records/24887/roles/groups",
+        "records_from": "https://kadi4mat.postlithiumstorage.org/api/records/24887/records?direction=in",
+        "records_to": "https://kadi4mat.postlithiumstorage.org/api/records/24887/records?direction=out",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/records/24887/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/records/24887",
+        "uploads": "https://kadi4mat.postlithiumstorage.org/api/records/24887/uploads",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/records/24887/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/records/24887"
+      },
+      "created_at": "2026-01-12T14:02:29.036783+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/281/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/281/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/281/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/281/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/281",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/281/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/281"
+        },
+        "displayname": "LM16 Battler",
+        "id": 281,
+        "identity": {
+          "type": "ldap",
+          "username": "lbattler"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "description": "XRD upload of Ag_LaB6_D which was measured 20260112. The file was measured using a Kα1-wavelength of 0.559407 Å.",
+      "extras": [
+        {
+          "key": "File parameter",
+          "type": "dict",
+          "value": [
+            {
+              "key": "File",
+              "type": "str",
+              "value": "1_20260112_01.raw"
+            },
+            {
+              "key": "Title",
+              "type": "str",
+              "value": "Ag_LaB6_D"
+            },
+            {
+              "key": "Created at",
+              "type": "date",
+              "value": "2026-01-12T13:58:00+00:00"
+            },
+            {
+              "key": "Created by",
+              "type": "str",
+              "value": "Powdat"
+            }
+          ]
+        },
+        {
+          "key": "Instrument parameter",
+          "type": "dict",
+          "value": [
+            {
+              "key": "Mode",
+              "type": "str",
+              "value": "Transmission"
+            },
+            {
+              "key": "Monochromator",
+              "type": "str",
+              "value": "Curved Germanium (111)"
+            },
+            {
+              "key": "X-Rays source",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Target",
+                  "type": "str",
+                  "value": "Silver"
+                },
+                {
+                  "key": "Kα1-wavelength",
+                  "type": "float",
+                  "unit": "Å",
+                  "value": 0.559407
+                }
+              ]
+            },
+            {
+              "key": "Generator",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Voltage",
+                  "type": "int",
+                  "unit": "kV",
+                  "value": 40
+                },
+                {
+                  "key": "Current",
+                  "type": "int",
+                  "unit": "mA",
+                  "value": 40
+                }
+              ]
+            },
+            {
+              "key": "Detector",
+              "type": "str",
+              "value": "MYTHEN"
+            }
+          ]
+        },
+        {
+          "key": "Range 1 from 1",
+          "type": "dict",
+          "value": [
+            {
+              "key": "Scan mode",
+              "type": "str",
+              "value": "Debye-Scherrer"
+            },
+            {
+              "key": "Scan type",
+              "type": "str",
+              "value": "2Theta"
+            },
+            {
+              "key": "PSD mode",
+              "type": "str",
+              "value": "Moving / Fixed Omega"
+            },
+            {
+              "key": "2Theta",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Begin",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 7
+                },
+                {
+                  "key": "End",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 43.885
+                },
+                {
+                  "key": "Step",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 0.015
+                }
+              ]
+            },
+            {
+              "key": "Omega",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Begin",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 0
+                },
+                {
+                  "key": "End",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 0
+                },
+                {
+                  "key": "Step",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "key": "Detector settings",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Time / step",
+                  "type": "float",
+                  "unit": "s",
+                  "value": 90
+                },
+                {
+                  "key": "PSD time",
+                  "type": "float",
+                  "unit": "s/step",
+                  "value": 10
+                }
+              ]
+            },
+            {
+              "key": "Data collection",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Start",
+                  "type": "date",
+                  "value": "2026-01-12T13:58:00+00:00"
+                },
+                {
+                  "key": "End",
+                  "type": "date",
+                  "value": "2026-01-12T14:03:00+00:00"
+                }
+              ]
+            },
+            {
+              "key": "Result information",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Number of data points",
+                  "type": "int",
+                  "unit": "points",
+                  "value": 2460
+                },
+                {
+                  "key": "Min. intensity",
+                  "type": "int",
+                  "unit": "counts",
+                  "value": 2
+                },
+                {
+                  "key": "Max. intensity",
+                  "type": "int",
+                  "unit": "counts",
+                  "value": 1486
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": 24887,
+      "identifier": "20260112_xrd_stoestadip_ag_calib_15",
+      "last_modified": "2026-01-26T16:44:24.565796+00:00",
+      "license": null,
+      "plain_description": "XRD upload of Ag_LaB6_D which was measured 20260112. The file was measured using a Kα1-wavelength of 0.559407 Å.",
+      "state": "active",
+      "tags": [
+        "ag",
+        "measurement",
+        "stadip",
+        "stoe",
+        "xrd"
+      ],
+      "title": "XRD of Ag_LaB6_D",
+      "type": "calibration",
+      "visibility": "private"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/records/24891/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/records/24891/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/records/24891",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/records/24891",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/records/24891/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/records/24891/records",
+        "new_upload": "https://kadi4mat.postlithiumstorage.org/api/records/24891/uploads"
+      },
+      "_links": {
+        "collections": "https://kadi4mat.postlithiumstorage.org/api/records/24891/collections",
+        "download_files": "https://kadi4mat.postlithiumstorage.org/api/records/24891/files/download",
+        "file_revisions": "https://kadi4mat.postlithiumstorage.org/api/records/24891/files/revisions",
+        "files": "https://kadi4mat.postlithiumstorage.org/api/records/24891/files",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/records/24891/roles/groups",
+        "records_from": "https://kadi4mat.postlithiumstorage.org/api/records/24891/records?direction=in",
+        "records_to": "https://kadi4mat.postlithiumstorage.org/api/records/24891/records?direction=out",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/records/24891/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/records/24891",
+        "uploads": "https://kadi4mat.postlithiumstorage.org/api/records/24891/uploads",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/records/24891/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/records/24891"
+      },
+      "created_at": "2026-01-13T08:41:41.858634+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/43/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/43/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/43/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/43/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/43",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/43/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/43"
+        },
+        "displayname": "Till Ortmann",
+        "id": 43,
+        "identity": {
+          "type": "ldap",
+          "username": "tortmann"
+        },
+        "orcid": "0000-0001-8482-1794",
+        "state": "active"
+      },
+      "description": "Raw data of Figure S2 in the publication \"Advanced Energy Materials_2023-13-2202712\"\n\nElectrochemical impedance data of a symmetrical **Au|Na~3.4~Zr~2~Si~2.4~P~0.6~O~12~|Au** cell in a temperature range between **-40°C** and **60 °C**.\n\nThe file contains a total of 16 impedance spectra, which were measured within a **frequency range of 7 kHz to 0.1 Hz**. The following temperature sequences have been used for the Arrhenius measurement: \n\n\n\n| Spectrum No. | Temperature / °C | **Notes**|\n| -------- | -------- | -------- |\n| 1    | 25    | - |\n| 2    | -40    | Climate chamber did not reach -40°  |\n| 3    | -40    | - |\n| 4    | -30    | - |\n| 5    | -20    | - |\n| 6    | -10   | - |\n| 7    | 0    | - |\n| 8    | 10    | - |\n| 9    | 20    | - |\n| 10    | 25    | - |\n| 11    | 30    | - |\n| 12    | 40    | - |\n| 13    | 50    | - |\n| 14    | 60    | - |\n| 15    | 25    | - |\n| 16    | 25    | - |",
+      "extras": [
+        {
+          "description": "Determined by optical image and ImageJ",
+          "key": "Gold electrode area",
+          "type": "float",
+          "unit": "cm²",
+          "value": 0.4888
+        },
+        {
+          "key": "Diameter NZSP Pellet",
+          "type": "float",
+          "unit": "cm",
+          "value": 10.3
+        },
+        {
+          "key": "Thickness NZSP Pellet",
+          "type": "float",
+          "unit": "cm",
+          "value": 0.24
+        }
+      ],
+      "id": 24891,
+      "identifier": "eis_sym-au-nzsp-au-cells_arrhenius",
+      "last_modified": "2026-01-13T08:49:33.944227+00:00",
+      "license": "CC-BY-NC-4.0",
+      "plain_description": "Raw data of Figure S2 in the publication \"Advanced Energy Materials_2023-13-2202712\" Electrochemical impedance data of a symmetrical Au|Na~3.4~Zr~2~Si~2.4~P~0.6~O~12~|Au cell in a temperature range between -40°C and 60 °C. The file contains a total of 16 impedance spectra, which were measured within a frequency range of 7 kHz to 0.1 Hz. The following temperature sequences have been used for the Arrhenius measurement: Spectrum No. Temperature / °C Notes 1 25 - 2 -40 Climate chamber did not reach -40° 3 -40 - 4 -30 - 5 -20 - 6 -10 - 7 0 - 8 10 - 9 20 - 10 25 - 11 30 - 12 40 - 13 50 - 14 60 - 15 25 - 16 25 -",
+      "state": "active",
+      "tags": [
+        "au",
+        "eis",
+        "nasicon",
+        "nzsp"
+      ],
+      "title": "EIS_sym Au-NZSP-Au Cells_Arrhenius",
+      "type": "electrochemical impedance spectroscopy",
+      "visibility": "public"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/records/24782/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/records/24782/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/records/24782",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/records/24782",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/records/24782/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/records/24782/records",
+        "new_upload": "https://kadi4mat.postlithiumstorage.org/api/records/24782/uploads"
+      },
+      "_links": {
+        "collections": "https://kadi4mat.postlithiumstorage.org/api/records/24782/collections",
+        "download_files": "https://kadi4mat.postlithiumstorage.org/api/records/24782/files/download",
+        "file_revisions": "https://kadi4mat.postlithiumstorage.org/api/records/24782/files/revisions",
+        "files": "https://kadi4mat.postlithiumstorage.org/api/records/24782/files",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/records/24782/roles/groups",
+        "records_from": "https://kadi4mat.postlithiumstorage.org/api/records/24782/records?direction=in",
+        "records_to": "https://kadi4mat.postlithiumstorage.org/api/records/24782/records?direction=out",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/records/24782/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/records/24782",
+        "uploads": "https://kadi4mat.postlithiumstorage.org/api/records/24782/uploads",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/records/24782/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/records/24782"
+      },
+      "created_at": "2025-12-22T12:38:39.134772+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/281/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/281/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/281/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/281/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/281",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/281/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/281"
+        },
+        "displayname": "LM16 Battler",
+        "id": 281,
+        "identity": {
+          "type": "ldap",
+          "username": "lbattler"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "description": "XRD upload of Ag_LaB6_T which was measured 20251222. The file was measured using a Kα1-wavelength of 0.559407 Å.",
+      "extras": [
+        {
+          "key": "File parameter",
+          "type": "dict",
+          "value": [
+            {
+              "key": "File",
+              "type": "str",
+              "value": "1_20251222_05.raw"
+            },
+            {
+              "key": "Title",
+              "type": "str",
+              "value": "Ag_LaB6_T"
+            },
+            {
+              "key": "Created at",
+              "type": "date",
+              "value": "2025-12-22T12:30:00+00:00"
+            },
+            {
+              "key": "Created by",
+              "type": "str",
+              "value": "Powdat"
+            }
+          ]
+        },
+        {
+          "key": "Instrument parameter",
+          "type": "dict",
+          "value": [
+            {
+              "key": "Mode",
+              "type": "str",
+              "value": "Transmission"
+            },
+            {
+              "key": "Monochromator",
+              "type": "str",
+              "value": "Curved Germanium (111)"
+            },
+            {
+              "key": "X-Rays source",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Target",
+                  "type": "str",
+                  "value": "Silver"
+                },
+                {
+                  "key": "Kα1-wavelength",
+                  "type": "float",
+                  "unit": "Å",
+                  "value": 0.559407
+                }
+              ]
+            },
+            {
+              "key": "Generator",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Voltage",
+                  "type": "int",
+                  "unit": "kV",
+                  "value": 40
+                },
+                {
+                  "key": "Current",
+                  "type": "int",
+                  "unit": "mA",
+                  "value": 40
+                }
+              ]
+            },
+            {
+              "key": "Detector",
+              "type": "str",
+              "value": "MYTHEN"
+            }
+          ]
+        },
+        {
+          "key": "Range 1 from 1",
+          "type": "dict",
+          "value": [
+            {
+              "key": "Scan mode",
+              "type": "str",
+              "value": "Transmission"
+            },
+            {
+              "key": "Scan type",
+              "type": "str",
+              "value": "2Theta:Omega"
+            },
+            {
+              "key": "PSD mode",
+              "type": "str",
+              "value": "Moving / Fixed Omega"
+            },
+            {
+              "key": "2Theta",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Begin",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 7
+                },
+                {
+                  "key": "End",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 43.885
+                },
+                {
+                  "key": "Step",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 0.015
+                }
+              ]
+            },
+            {
+              "key": "Omega",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Begin",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 3.5
+                },
+                {
+                  "key": "End",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 21.942
+                },
+                {
+                  "key": "Step",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 0.007
+                }
+              ]
+            },
+            {
+              "key": "Detector settings",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Time / step",
+                  "type": "float",
+                  "unit": "s",
+                  "value": 180
+                },
+                {
+                  "key": "PSD time",
+                  "type": "float",
+                  "unit": "s/step",
+                  "value": 20
+                }
+              ]
+            },
+            {
+              "key": "Data collection",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Start",
+                  "type": "date",
+                  "value": "2025-12-22T12:30:00+00:00"
+                },
+                {
+                  "key": "End",
+                  "type": "date",
+                  "value": "2025-12-22T12:38:00+00:00"
+                }
+              ]
+            },
+            {
+              "key": "Result information",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Number of data points",
+                  "type": "int",
+                  "unit": "points",
+                  "value": 2460
+                },
+                {
+                  "key": "Min. intensity",
+                  "type": "int",
+                  "unit": "counts",
+                  "value": 3
+                },
+                {
+                  "key": "Max. intensity",
+                  "type": "int",
+                  "unit": "counts",
+                  "value": 4519
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": 24782,
+      "identifier": "20251222_xrd_stoestadip_ag_calib_14",
+      "last_modified": "2026-01-12T14:02:46.899536+00:00",
+      "license": null,
+      "plain_description": "XRD upload of Ag_LaB6_T which was measured 20251222. The file was measured using a Kα1-wavelength of 0.559407 Å.",
+      "state": "active",
+      "tags": [
+        "ag",
+        "measurement",
+        "stadip",
+        "stoe",
+        "xrd"
+      ],
+      "title": "XRD of Ag_LaB6_T",
+      "type": "calibration",
+      "visibility": "private"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/records/24604/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/records/24604/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/records/24604",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/records/24604",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/records/24604/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/records/24604/records",
+        "new_upload": "https://kadi4mat.postlithiumstorage.org/api/records/24604/uploads"
+      },
+      "_links": {
+        "collections": "https://kadi4mat.postlithiumstorage.org/api/records/24604/collections",
+        "download_files": "https://kadi4mat.postlithiumstorage.org/api/records/24604/files/download",
+        "file_revisions": "https://kadi4mat.postlithiumstorage.org/api/records/24604/files/revisions",
+        "files": "https://kadi4mat.postlithiumstorage.org/api/records/24604/files",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/records/24604/roles/groups",
+        "records_from": "https://kadi4mat.postlithiumstorage.org/api/records/24604/records?direction=in",
+        "records_to": "https://kadi4mat.postlithiumstorage.org/api/records/24604/records?direction=out",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/records/24604/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/records/24604",
+        "uploads": "https://kadi4mat.postlithiumstorage.org/api/records/24604/uploads",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/records/24604/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/records/24604"
+      },
+      "created_at": "2025-08-28T08:35:57.407796+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/281/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/281/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/281/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/281/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/281",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/281/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/281"
+        },
+        "displayname": "LM16 Battler",
+        "id": 281,
+        "identity": {
+          "type": "ldap",
+          "username": "lbattler"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "description": "XRD upload of Mo_LaB6_T which was measured 20250828. The file was measured using a Kα1-wavelength of 0.709300 Å.",
+      "extras": [
+        {
+          "key": "File parameter",
+          "type": "dict",
+          "value": [
+            {
+              "key": "File",
+              "type": "str",
+              "value": "1_20250828_02.raw"
+            },
+            {
+              "key": "Title",
+              "type": "str",
+              "value": "Mo_LaB6_T"
+            },
+            {
+              "key": "Created at",
+              "type": "date",
+              "value": "2025-08-28T08:33:00+00:00"
+            },
+            {
+              "key": "Created by",
+              "type": "str",
+              "value": "Powdat"
+            }
+          ]
+        },
+        {
+          "key": "Instrument parameter",
+          "type": "dict",
+          "value": [
+            {
+              "key": "Mode",
+              "type": "str",
+              "value": "Transmission"
+            },
+            {
+              "key": "Monochromator",
+              "type": "str",
+              "value": "Curved Germanium (111)"
+            },
+            {
+              "key": "X-Rays source",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Target",
+                  "type": "str",
+                  "value": "Molybdenum"
+                },
+                {
+                  "key": "Kα1-wavelength",
+                  "type": "float",
+                  "unit": "Å",
+                  "value": 0.7093
+                }
+              ]
+            },
+            {
+              "key": "Generator",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Voltage",
+                  "type": "int",
+                  "unit": "kV",
+                  "value": 50
+                },
+                {
+                  "key": "Current",
+                  "type": "int",
+                  "unit": "mA",
+                  "value": 40
+                }
+              ]
+            },
+            {
+              "key": "Detector",
+              "type": "str",
+              "value": "MYTHEN"
+            }
+          ]
+        },
+        {
+          "key": "Range 1 from 1",
+          "type": "dict",
+          "value": [
+            {
+              "key": "Scan mode",
+              "type": "str",
+              "value": "Transmission"
+            },
+            {
+              "key": "Scan type",
+              "type": "str",
+              "value": "2Theta:Omega"
+            },
+            {
+              "key": "PSD mode",
+              "type": "str",
+              "value": "Moving / Fixed Omega"
+            },
+            {
+              "key": "2Theta",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Begin",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 8
+                },
+                {
+                  "key": "End",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 51.035
+                },
+                {
+                  "key": "Step",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 0.015
+                }
+              ]
+            },
+            {
+              "key": "Omega",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Begin",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 4
+                },
+                {
+                  "key": "End",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 25.517
+                },
+                {
+                  "key": "Step",
+                  "type": "float",
+                  "unit": "°",
+                  "value": 0.007
+                }
+              ]
+            },
+            {
+              "key": "Detector settings",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Time / step",
+                  "type": "float",
+                  "unit": "s",
+                  "value": 40
+                },
+                {
+                  "key": "PSD time",
+                  "type": "float",
+                  "unit": "s/step",
+                  "value": 4.444444444444445
+                }
+              ]
+            },
+            {
+              "key": "Data collection",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Start",
+                  "type": "date",
+                  "value": "2025-08-28T08:33:00+00:00"
+                },
+                {
+                  "key": "End",
+                  "type": "date",
+                  "value": "2025-08-28T08:36:00+00:00"
+                }
+              ]
+            },
+            {
+              "key": "Result information",
+              "type": "dict",
+              "value": [
+                {
+                  "key": "Number of data points",
+                  "type": "int",
+                  "unit": "points",
+                  "value": 2870
+                },
+                {
+                  "key": "Min. intensity",
+                  "type": "int",
+                  "unit": "counts",
+                  "value": 0
+                },
+                {
+                  "key": "Max. intensity",
+                  "type": "int",
+                  "unit": "counts",
+                  "value": 2073
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": 24604,
+      "identifier": "20250828_xrd_stoestadip_mo_calib_2",
+      "last_modified": "2026-01-07T14:42:36.954206+00:00",
+      "license": null,
+      "plain_description": "XRD upload of Mo_LaB6_T which was measured 20250828. The file was measured using a Kα1-wavelength of 0.709300 Å.",
+      "state": "active",
+      "tags": [
+        "measurement",
+        "mo",
+        "stadip",
+        "stoe",
+        "xrd"
+      ],
+      "title": "XRD of Mo_LaB6_T",
+      "type": "calibration",
+      "visibility": "private"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/records/24873/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/records/24873/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/records/24873",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/records/24873",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/records/24873/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/records/24873/records",
+        "new_upload": "https://kadi4mat.postlithiumstorage.org/api/records/24873/uploads"
+      },
+      "_links": {
+        "collections": "https://kadi4mat.postlithiumstorage.org/api/records/24873/collections",
+        "download_files": "https://kadi4mat.postlithiumstorage.org/api/records/24873/files/download",
+        "file_revisions": "https://kadi4mat.postlithiumstorage.org/api/records/24873/files/revisions",
+        "files": "https://kadi4mat.postlithiumstorage.org/api/records/24873/files",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/records/24873/roles/groups",
+        "records_from": "https://kadi4mat.postlithiumstorage.org/api/records/24873/records?direction=in",
+        "records_to": "https://kadi4mat.postlithiumstorage.org/api/records/24873/records?direction=out",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/records/24873/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/records/24873",
+        "uploads": "https://kadi4mat.postlithiumstorage.org/api/records/24873/uploads",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/records/24873/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/records/24873"
+      },
+      "created_at": "2026-01-06T14:37:49.887285+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/259/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/259/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/259/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/259/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/259",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/259/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/259"
+        },
+        "displayname": "Isabel Morhenn",
+        "id": 259,
+        "identity": {
+          "type": "ldap",
+          "username": "imorhenn"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "description": "",
+      "extras": [
+        {
+          "key": "Electrode",
+          "type": "str",
+          "value": "IM-B20-C3"
+        },
+        {
+          "key": "upper potential limit",
+          "type": "float",
+          "unit": "V",
+          "value": 0.4
+        },
+        {
+          "key": "lower potential limit",
+          "type": "float",
+          "unit": "V",
+          "value": 1.5
+        },
+        {
+          "key": "charging rate",
+          "type": "float",
+          "unit": "C",
+          "value": 0.2
+        },
+        {
+          "key": "current I (negative if discharged first)",
+          "type": "float",
+          "unit": "µA",
+          "value": 45.176
+        },
+        {
+          "key": "number of cycles",
+          "type": "int",
+          "unit": null,
+          "value": 141
+        }
+      ],
+      "id": 24873,
+      "identifier": "im-b20-c3-gcpl",
+      "last_modified": "2026-01-06T14:49:53.063053+00:00",
+      "license": null,
+      "plain_description": "",
+      "state": "active",
+      "tags": [
+        "gcpl"
+      ],
+      "title": "IM-B20-C3-gcpl",
+      "type": "gcpl",
+      "visibility": "public"
+    },
+    {
+      "_actions": {
+        "add_group_role": "https://kadi4mat.postlithiumstorage.org/api/records/24876/roles/groups",
+        "add_user_role": "https://kadi4mat.postlithiumstorage.org/api/records/24876/roles/users",
+        "delete": "https://kadi4mat.postlithiumstorage.org/api/records/24876",
+        "edit": "https://kadi4mat.postlithiumstorage.org/api/records/24876",
+        "link_collection": "https://kadi4mat.postlithiumstorage.org/api/records/24876/collections",
+        "link_record": "https://kadi4mat.postlithiumstorage.org/api/records/24876/records",
+        "new_upload": "https://kadi4mat.postlithiumstorage.org/api/records/24876/uploads"
+      },
+      "_links": {
+        "collections": "https://kadi4mat.postlithiumstorage.org/api/records/24876/collections",
+        "download_files": "https://kadi4mat.postlithiumstorage.org/api/records/24876/files/download",
+        "file_revisions": "https://kadi4mat.postlithiumstorage.org/api/records/24876/files/revisions",
+        "files": "https://kadi4mat.postlithiumstorage.org/api/records/24876/files",
+        "group_roles": "https://kadi4mat.postlithiumstorage.org/api/records/24876/roles/groups",
+        "records_from": "https://kadi4mat.postlithiumstorage.org/api/records/24876/records?direction=in",
+        "records_to": "https://kadi4mat.postlithiumstorage.org/api/records/24876/records?direction=out",
+        "revisions": "https://kadi4mat.postlithiumstorage.org/api/records/24876/revisions",
+        "self": "https://kadi4mat.postlithiumstorage.org/api/records/24876",
+        "uploads": "https://kadi4mat.postlithiumstorage.org/api/records/24876/uploads",
+        "user_roles": "https://kadi4mat.postlithiumstorage.org/api/records/24876/roles/users",
+        "view": "https://kadi4mat.postlithiumstorage.org/records/24876"
+      },
+      "created_at": "2026-01-06T14:42:27.215593+00:00",
+      "creator": {
+        "_links": {
+          "collections": "https://kadi4mat.postlithiumstorage.org/api/users/259/collections",
+          "groups": "https://kadi4mat.postlithiumstorage.org/api/users/259/groups",
+          "identities": "https://kadi4mat.postlithiumstorage.org/api/users/259/identities",
+          "records": "https://kadi4mat.postlithiumstorage.org/api/users/259/records",
+          "self": "https://kadi4mat.postlithiumstorage.org/api/users/259",
+          "templates": "https://kadi4mat.postlithiumstorage.org/api/users/259/templates",
+          "view": "https://kadi4mat.postlithiumstorage.org/users/259"
+        },
+        "displayname": "Isabel Morhenn",
+        "id": 259,
+        "identity": {
+          "type": "ldap",
+          "username": "imorhenn"
+        },
+        "orcid": null,
+        "state": "active"
+      },
+      "description": "",
+      "extras": [
+        {
+          "key": "Cell",
+          "type": "dict",
+          "value": [
+            {
+              "key": "cell formate (coin cell/swagelok)",
+              "type": "str",
+              "value": "Coin Cell"
+            },
+            {
+              "key": "seperator",
+              "type": "str",
+              "value": "GF/D"
+            },
+            {
+              "key": "electrolyte",
+              "type": "str",
+              "value": "2M LiClO4 in PC"
+            },
+            {
+              "key": "counter electrode",
+              "type": "str",
+              "value": "IM-B19-C1"
+            },
+            {
+              "key": "reference electrode (only for 3 electrode cells)",
+              "type": "str",
+              "value": null
+            }
+          ]
+        },
+        {
+          "key": "Electrode",
+          "type": "dict",
+          "value": [
+            {
+              "key": "total mass",
+              "type": "float",
+              "unit": "mg",
+              "value": 9.924
+            },
+            {
+              "key": "composite mass",
+              "type": "float",
+              "unit": "mg",
+              "value": 9.924
+            },
+            {
+              "key": "active material mass",
+              "type": "float",
+              "unit": "mg",
+              "value": 5.169
+            },
+            {
+              "key": "electrode surface area",
+              "type": "float",
+              "unit": "cm^2",
+              "value": 0.79
+            },
+            {
+              "key": "mass loading",
+              "type": "float",
+              "unit": "mg/cm^2",
+              "value": 6.582
+            },
+            {
+              "key": "electrode capacity",
+              "type": "float",
+              "unit": "µAh",
+              "value": 225.881
+            },
+            {
+              "key": "number of electrons transferred",
+              "type": "int",
+              "unit": "electrons",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "key": "theoretical specific capacity",
+          "type": "float",
+          "unit": "mAh/g",
+          "value": 43.7
+        }
+      ],
+      "id": 24876,
+      "identifier": "im-b20-c3",
+      "last_modified": "2026-01-06T14:48:20.837641+00:00",
+      "license": null,
+      "plain_description": "",
+      "state": "active",
+      "tags": [
+        "cell",
+        "electrode"
+      ],
+      "title": "IM-B20-C3",
+      "type": "cell",
+      "visibility": "public"
+    }
+  ]
+}
